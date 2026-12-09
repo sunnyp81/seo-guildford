@@ -7,8 +7,8 @@ const faqs = [
   { q: "What matters most for a restaurant's visibility on Google?", a: "The Google Business Profile: correct hours, menu, photos, a booking link and reviews. Then a website with the menu as readable text and clear booking." },
   { q: "Should the menu be a PDF?", a: "Put it on the page as text. A PDF is harder to read on a phone and harder for search engines and AI answers to use." },
   { q: "How should I handle reviews?", a: "Ask happy diners to review and reply to every review, good or bad, politely and briefly. Never buy reviews or reward positive ones." },
-  { q: "Are booking and delivery platforms good or bad for SEO?", a: "They can bring bookings, but they take a cut and own the customer. Keep a direct booking route on your own site and link to it from your profile." },
-  { q: "Do allergen and hygiene details matter?", a: "Yes, for trust and for the law. Show allergen information as required and display your food hygiene rating if you have one. Check the Food Standards Agency's guidance." },
+  { q: "Are booking and delivery platforms good or bad for SEO?", a: "They can bring bookings, but they usually charge commission and hold the customer details. Keep a direct booking route on your own site and link to it from your profile." },
+  { q: "Do allergen and hygiene details matter?", a: "Yes, for trust and for the law. Food businesses must give allergen information, and a hygiene rating can reassure diners. Check the Food Standards Agency's guidance for what applies to you." },
   { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400." },
 ];
 ---
@@ -16,13 +16,13 @@ const faqs = [
   path="/industries/restaurants/"
   title="SEO for Restaurants and Cafes in Guildford"
   description="SEO for restaurants and cafes: Google profile, menu as text, reviews, booking links, local pages and Guildford search and click-price data."
-  headline="SEO for restaurants: tables booked and orders placed"
+  headline="SEO for restaurants: more tables booked"
   eyebrow="Sector guide, checked 9 December 2026"
   crumbs={[{ label: "Industries", href: "/industries/" }, { label: "SEO for restaurants" }]}
   lead="Diners decide on the map results, photos and reviews. A restaurant wins with a complete Google profile, a menu on the page as text and a simple way to book directly."
   points={[
     "'Restaurants guildford' has 2,900 searches a month and 'cafe guildford' 1,000, and clicks cost only about £0.53 and £0.21.",
-    "Cheap clicks mean ads are not the whole answer; reviews and profile quality decide.",
+    "Clicks are cheap, which suggests little ad competition, so reviews and the profile decide who gets the booking.",
     "The Google profile comes first: menu, photos, hours and a booking link.",
     "Put the menu on the page as text, not only as a PDF.",
     "Keep a direct booking route alongside any platform.",
@@ -37,15 +37,16 @@ const faqs = [
   formHeading="Get a free audit for your restaurant"
   formSubject="SEO Guildford: restaurant SEO enquiry"
 >
-  <Fragment slot="title">SEO for <span class="mark">restaurants</span>: tables booked and orders placed</Fragment>
+  <Fragment slot="title">SEO for <span class="mark">restaurants</span>: more tables booked</Fragment>
 
   <h2>Where diners decide</h2>
   <p>Hospitality searches in Guildford are some of the busiest and cheapest I measured. People search for places to eat all the time, and most choose from what appears in the map results.</p>
-  <LocalDemand services={["restaurants", "cafe", "hotels", "florist"]} title="Hospitality searches in Guildford: monthly volume and average click price" />
-  <p>Low click prices mean advertisers are not bidding hard here. See the <a href="/cost-per-click/">Guildford click price data</a>. It is the profile and the reviews that set restaurants apart.</p>
+  <LocalDemand services={["restaurants", "cafe", "hotels"]} title="Hospitality searches in Guildford: monthly volume and average click price" />
+  <p>Clicks are cheap here, about £0.53 for 'restaurants guildford', which suggests little ad competition. Diners still choose from the map results and reviews, so I start with the profile.</p>
 
   <h2>Google profile first</h2>
-  <p>Add the menu, photos of the dining room and the food, accurate hours including bank holidays, the booking link and the right categories. Update it whenever the menu changes. See <a href="/local-seo/">local SEO</a>.</p>
+  <p>Add the menu, photos of the dining room and the food, accurate hours including bank holidays, the booking link and the right categories. Update it whenever the menu changes.</p>
+  <p>See <a href="/local-seo/">local SEO</a>.</p>
 
   <h2>Reviews: asking and replying</h2>
   <p>Put a review link on the receipt or table card, and reply to every review in your own voice. Never buy reviews or offer a reward for a good one.</p>
@@ -57,14 +58,17 @@ const faqs = [
   <FlowDiagram title="Searches a restaurant can own" steps={[{ t: "Cuisine and area", d: "Italian in Guildford" }, { t: "Occasion", d: "Sunday lunch, birthdays, groups" }, { t: "Dietary", d: "Vegan, gluten-free menus" }, { t: "Private dining", d: "Events and party bookings" }]} caption="Make each page only if it is true for your restaurant." />
 
   <h2>Booking and delivery platforms</h2>
-  <p>Platforms bring covers but own the customer and take a cut. Keep a booking page on your own site and link it from your profile so regulars can book direct.</p>
+  <p>Platforms bring covers, but they usually charge commission and hold the customer details. Keep a booking page on your own site and link it from your profile so regulars can book direct.</p>
 
   <h2>Allergens and hygiene</h2>
-  <p>Display allergen information as the law requires, and your food hygiene rating if you want diners to see it. Check the Food Standards Agency's <a href="https://www.food.gov.uk/" target="_blank" rel="noopener noreferrer">guidance</a>.</p>
+  <p>Give allergen information as UK food law requires, and show your hygiene rating if you have one.</p>
+  <p>The Food Standards Agency explains how in its <a href="https://www.food.gov.uk/business-guidance/allergen-guidance-for-food-businesses" target="_blank" rel="noopener noreferrer">allergen guidance</a>.</p>
 
   <h2>Cost and timescale</h2>
-  <p>A technical audit is £500 and monthly plans start at £500. I am not VAT-registered. See <a href="/pricing/">pricing</a>. Judge the work after three months.</p>
+  <p>A technical audit is £500 and monthly plans start at £500. I am not VAT-registered.</p>
+  <p>See <a href="/pricing/">pricing</a>. Judge the work after three months.</p>
 
-  <h2>Next step</h2>
-  <p>Ask for the <a href="/free-audit/">free audit</a>.</p>
+  <h2>What to send me</h2>
+  <p>Send your restaurant's name and website address through the form below. I reply within one working day.</p>
+  <p>The <a href="/free-audit/">free audit</a> reviews your profile, your menu page and your booking route.</p>
 </GuidePage>

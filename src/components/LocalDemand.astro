@@ -14,8 +14,8 @@ const gbp = (n: number | null) => (n === null ? "no click price" : "£" + n.toFi
   <ul class="hbars" aria-label={title}>
     {rows.map((r) => (
       <li>
-        <span class="hb-label">{r.keyword}<em>{r.searches.toLocaleString("en-GB")} searches a month, {gbp(r.cpc)} a click</em></span>
-        <span class="hb-track" role="img" aria-label={`${r.keyword}: ${r.searches} searches a month, average click price ${gbp(r.cpc)}`}>
+        <span class="hb-label">{r.keyword}<em>{r.searches.toLocaleString("en-GB")} searches a month, {r.cpc === null ? "no click price available" : gbp(r.cpc) + " a click"}</em></span>
+        <span class="hb-track" role="img" aria-label={`${r.keyword}: ${r.searches} searches a month, average click price ${r.cpc === null ? "not available" : gbp(r.cpc)}`}>
           <span class="hb-fill" style={`left:0;width:${Math.max(1.5, (r.searches / maxSearches) * 100)}%`}></span>
         </span>
       </li>

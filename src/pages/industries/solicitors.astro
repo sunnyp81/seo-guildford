@@ -8,7 +8,7 @@ const faqs = [
   { q: "Do solicitors need to show prices on their website?", a: "The SRA has transparency rules that cover price and service information for some kinds of work. Read the current rules on the SRA's website and ask your compliance officer what applies to your firm. I build pages to your confirmed wording." },
   { q: "Which practice areas should have their own page?", a: "Every area you want instructions in: conveyancing, wills and probate, family, employment, commercial and so on. Each needs its own page answering what a client asks, not a list on one page." },
   { q: "Can reviews be used on a law firm's site?", a: "Yes, with care. Reviews must be genuine and not selectively edited, and the rules on advertising apply. Check the SRA and the ASA guidance, then agree wording with your compliance lead." },
-  { q: "How long does SEO take for a law firm?", a: "Plan on three months before judging the work and six before judging enquiries. Legal searches are some of the most expensive to advertise for, so the competition is real." },
+  { q: "How long does SEO take for a law firm?", a: "Plan on three months before judging the work and six before judging enquiries. Will writing clicks cost about £20.98 in the data on this page, so the competition for legal searches is real." },
   { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400. A firm with many practice areas usually starts with the audit." },
 ];
 ---
@@ -24,13 +24,13 @@ const faqs = [
     "One page per practice area beats one page listing everything; each answers the questions clients ask.",
     "Guildford has 140 searches a month for 'solicitors guildford' and Google Ads clicks cost about £8.03 on average.",
     "A strong Google Business Profile and genuine reviews decide who appears in the map results.",
-    "The SRA publishes rules on what a firm's website must show; build to your compliance lead's wording.",
+    "The SRA publishes transparency rules for firm websites; check the current version and build to your compliance lead's wording.",
     "Plans from £500 a month; a free audit shows where you stand first.",
   ]}
   facts={[
     { k: "Guildford searches, 'solicitors guildford'", v: "140 a month" },
     { k: "Average Google Ads click", v: "£8.03" },
-    { k: "Regulator", v: "SRA", href: "https://www.sra.org.uk/" },
+    { k: "Regulator", v: "SRA transparency rules", href: "https://www.sra.org.uk/solicitors/resources/transparency/" },
     { k: "Judge enquiries after", v: "6 months" },
   ]}
   faqs={faqs}
@@ -40,26 +40,30 @@ const faqs = [
   <Fragment slot="title">SEO for <span class="mark">solicitors</span>: how clients really find a firm</Fragment>
 
   <h2>What clients search for</h2>
-  <p>Legal searches are specific: the service, then the town. Someone buying a house searches for conveyancing, someone writing a will searches for exactly that. The searches are small in Guildford but the instruction behind each one can be worth far more than a click costs.</p>
+  <p>Legal searches are specific: the service, then the town. Someone buying a house searches for conveyancing, someone writing a will searches for exactly that. The searches are small in Guildford and each one comes from someone who needs a solicitor.</p>
   <LocalDemand services={["solicitors", "conveyancing", "will writing", "divorce solicitor"]} title="Legal searches in Guildford: monthly volume and average click price" />
-  <p>Advertisers pay for these clicks, which is why law is among the dearest sectors on my <a href="/cost-per-click/">Guildford click price page</a>. Organic results are the long-term alternative.</p>
+  <p>Advertisers pay about £20.98 a click for will writing and £12.36 for conveyancing in the data above. Organic results are the long-term alternative.</p>
 
   <h2>Practice-area pages that match what people search</h2>
   <p>Each service gets its own page with a plain answer first, then who it is for, how the process works, how long it takes and what it costs where you are able to say. A page for conveyancing, another for wills and probate and another for family law each target a different question. I check the existing pages in Search Console first and improve those before adding new ones.</p>
 
   <h2>Local visibility: profile, reviews and the map results</h2>
-  <p>A firm's Google Business Profile needs the right main category, the services listed and an address visitors can use. Reviews should come from real clients, after the matter is complete and with the client's agreement. Replies need care so that nothing confidential appears. See <a href="/local-seo/">local SEO for Guildford businesses</a> for the monthly routine.</p>
+  <p>A firm's Google Business Profile needs the right main category, the services listed and an address visitors can use. Reviews should come from real clients, after the matter is complete and with the client's agreement. Replies need care so that nothing confidential appears.</p>
+  <p>See <a href="/local-seo/">local SEO for Guildford businesses</a> for the monthly routine.</p>
 
   <h2>Rules to build in</h2>
-  <p>The Solicitors Regulation Authority sets rules for how firms present themselves, including information on its transparency rules, and the Advertising Standards Authority covers advertising claims. I do not give legal or compliance advice. Check the current rules at the <a href="https://www.sra.org.uk/" target="_blank" rel="noopener noreferrer">SRA</a> and the <a href="https://www.asa.org.uk/" target="_blank" rel="noopener noreferrer">ASA</a>, agree the wording with your compliance lead and I will build the pages to it.</p>
+  <p>The Solicitors Regulation Authority publishes transparency rules for how firms present themselves, and the Advertising Standards Authority covers advertising claims. I do not give legal or compliance advice.</p>
+  <p>Check the current rules at the <a href="https://www.sra.org.uk/solicitors/resources/transparency/" target="_blank" rel="noopener noreferrer">SRA</a> and the <a href="https://www.asa.org.uk/" target="_blank" rel="noopener noreferrer">ASA</a>, agree the wording with your compliance lead and I will build the pages to it.</p>
   <ChecklistFigure title="Trust signals worth showing, once confirmed" items={["Named solicitors and their roles", "SRA registration number", "Fixed fees where you offer them", "Real client reviews", "Clear contact and complaints information", "Office address and opening hours"]} caption="I only publish facts you confirm." />
 
   <h2>Content that earns instructions</h2>
   <p>Guides to the process, cost pages and answers to the questions clients ask on the first call all earn trust before the first call. Each is written from your own knowledge and checked with you before it goes live.</p>
 
   <h2>What it costs and how long it takes</h2>
-  <p>A technical audit is £500 and a comprehensive audit is £750. Monthly plans start at £500 for Starter and £1,000 for Growth. I am not VAT-registered, so no VAT is added. Judge the work after three months and the enquiries after six. See <a href="/pricing/">pricing</a> and the <a href="/cost/">UK SEO cost guide</a>.</p>
+  <p>A technical audit is £500 and a comprehensive audit is £750. Monthly plans start at £500 for Starter and £1,000 for Growth. I am not VAT-registered, so no VAT is added. Judge the work after three months and the enquiries after six.</p>
+  <p>See <a href="/pricing/">pricing</a>.</p>
 
-  <h2>Next step</h2>
-  <p>Ask for the <a href="/free-audit/">free audit</a>. I will review your site, profile and the practice-area pages that matter most.</p>
+  <h2>What to send me</h2>
+  <p>Send your firm's website address and practice areas through the form below and I reply within one working day.</p>
+  <p>The <a href="/free-audit/">free audit</a> reviews your site, your profile and the practice-area pages that matter most.</p>
 </GuidePage>

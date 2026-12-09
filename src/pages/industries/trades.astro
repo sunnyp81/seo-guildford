@@ -8,7 +8,7 @@ const faqs = [
   { q: "Do I need a page for every town?", a: "Only for towns you really serve, and each page must say something true and useful about the work there. Copying one page and swapping the town name is thin content and can hurt." },
   { q: "Can I list a Gas Safe or NICEIC number?", a: "Yes, if it is yours and current. Show the registration and link people to the official register so they can check. Never display a mark you do not hold." },
   { q: "Do I need a shop front for Google Maps?", a: "No. A service-area business removes its address from the profile and lists the areas it covers." },
-  { q: "How much time does it take?", a: "A solo tradesperson can keep a profile in good shape in about two hours a week: replies to reviews, photos of finished jobs and answers to missed calls." },
+  { q: "How much time does it take?", a: "A solo tradesperson can keep a profile in good shape with a regular weekly slot for replies to reviews, photos of finished jobs and answers to missed calls." },
   { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400. A one-off profile and site review is a sensible first step for a small firm." },
 ];
 ---
@@ -16,7 +16,7 @@ const faqs = [
   path="/industries/trades/"
   title="SEO for Plumbers and Electricians in Guildford"
   description="SEO for plumbers, electricians and local trades: service-area pages, Google profile for service-area businesses, trust marks, reviews and Guildford search data."
-  headline="SEO for plumbers and electricians: get the emergency and quote calls"
+  headline="SEO for plumbers, electricians and other trades: get the emergency and quote calls"
   eyebrow="Sector guide, checked 9 December 2026"
   crumbs={[{ label: "Industries", href: "/industries/" }, { label: "SEO for plumbers and electricians" }]}
   lead="Trade searches are about now and near me. You win calls with a strong Google profile, honest reviews and one useful page for each job and each town you actually cover."
@@ -25,33 +25,34 @@ const faqs = [
     "Ads for 'locksmith guildford' cost about £27.69 a click; organic calls avoid that.",
     "A service-area profile removes the address and lists the areas you cover.",
     "Gas Safe, NICEIC and TrustMark marks build trust, but only show ones you hold.",
-    "About two hours a week keeps a profile in good shape.",
+    "A regular weekly slot for replies, photos and missed calls keeps a profile in good shape.",
   ]}
   facts={[
     { k: "'Plumber Guildford' searches", v: "260 a month" },
     { k: "Average click, plumber", v: "£6.94" },
     { k: "Average click, locksmith", v: "£27.69" },
-    { k: "Registers to link", v: "Gas Safe, NICEIC", href: "https://www.gassaferegister.co.uk/" },
+    { k: "Register to link", v: "Gas Safe Register", href: "https://www.gassaferegister.co.uk/" },
   ]}
   faqs={faqs}
   formHeading="Get a free audit for your trade business"
   formSubject="SEO Guildford: trades SEO enquiry"
 >
-  <Fragment slot="title">SEO for <span class="mark">plumbers and electricians</span>: get the emergency and quote calls</Fragment>
+  <Fragment slot="title">SEO for <span class="mark">plumbers, electricians and other trades</span>: get the emergency and quote calls</Fragment>
 
   <h2>What customers search for</h2>
   <p>People call the first trusted firm that answers, so what matters is being visible in the map results and on the ordinary results for the job and the town.</p>
   <LocalDemand services={["plumber", "electrician", "boiler repair", "locksmith", "roofer", "builder"]} title="Trade searches in Guildford: monthly volume and average click price" />
-  <p>These clicks are some of the dearest on my <a href="/cost-per-click/">Guildford click price page</a>. Locksmith clicks, at about £27.69, are the dearest of all 78 services I checked.</p>
+  <p>Locksmith clicks, at about £27.69, are the dearest on my full Guildford click price list.</p>
 
   <h2>Service-area pages that rank</h2>
   <p>One page per main service (boiler repair, rewiring, emergency call-out) and a page for each town you really cover. Each page names the work, the area, how quickly you can attend and what the job usually involves. I help you collect real photos and short job descriptions from your own work. A page that only repeats the town name does not help anyone.</p>
 
   <h2>Google profile for a service-area business</h2>
-  <p>If you work from home or travel to customers, remove the address from your profile and list your service areas, following <a href="https://support.google.com/business/answer/9157481" target="_blank" rel="noopener noreferrer">Google's help page for service-area businesses</a>. Use the right main category (plumber, electrician), add every service you do, post photos of finished jobs and keep your phone line answered. See <a href="/local-seo/">local SEO</a> and the <a href="/not-on-google-maps/">Google Maps check</a>.</p>
+  <p>If you work from home or travel to customers, remove the address from your profile and list your service areas. Use the right main category (plumber, electrician), add every service you do, post photos of finished jobs and keep your phone line answered.</p>
+  <p>Google explains the set-up on <a href="https://support.google.com/business/answer/9157481" target="_blank" rel="noopener noreferrer">its service-area help page</a>. See <a href="/local-seo/">local SEO</a>.</p>
 
   <h2>Trust signals, only if confirmed</h2>
-  <ChecklistFigure title="Show only what you hold" items={["Gas Safe registration number and a link to the register", "NICEIC or similar scheme membership", "TrustMark registration if you have it", "Public liability insurance", "Years trading, if you can prove it", "Real reviews from real customers"]} caption="Check the registers at gassaferegister.co.uk, niceic.com and trustmark.org.uk." />
+  <ChecklistFigure title="Show only what you hold" items={["Gas Safe registration number and a link to the register", "NICEIC or similar scheme membership", "TrustMark registration if you have it", "Public liability insurance", "Years trading, if you can prove it", "Real reviews from real customers"]} caption="Each scheme has its own public register you can link to." />
   <p>You can verify a Gas Safe engineer on the <a href="https://www.gassaferegister.co.uk/" target="_blank" rel="noopener noreferrer">Gas Safe Register</a>, and an electrician's scheme membership through <a href="https://www.niceic.com/" target="_blank" rel="noopener noreferrer">NICEIC</a>. TrustMark has its own <a href="https://www.trustmark.org.uk/" target="_blank" rel="noopener noreferrer">register</a>.</p>
 
   <h2>Reviews, photos and directories</h2>
@@ -60,7 +61,7 @@ const faqs = [
   <h2>Call tracking and what to measure</h2>
   <p>I set up call tracking so you can see which page or listing produced each call. A monthly count of calls and quote requests matters more than rankings.</p>
 
-  <h2>A two-hours-a-week plan</h2>
+  <h2>A weekly plan you can keep up</h2>
   <ul>
     <li>Reply to every review and every message.</li>
     <li>Post two photos of finished jobs.</li>
@@ -69,8 +70,10 @@ const faqs = [
   </ul>
 
   <h2>Cost and timescale</h2>
-  <p>A technical audit is £500 and monthly plans start at £500. I am not VAT-registered. See <a href="/pricing/">pricing</a>. Judge the work after three months and calls after six.</p>
+  <p>A technical audit is £500 and monthly plans start at £500. I am not VAT-registered.</p>
+  <p>See <a href="/pricing/">pricing</a>. Judge the work after three months and calls after six.</p>
 
-  <h2>Next step</h2>
-  <p>Ask for the <a href="/free-audit/">free audit</a>.</p>
+  <h2>What to send me</h2>
+  <p>Send your business name, the jobs you want more of and the towns you cover through the form below. I reply within one working day.</p>
+  <p>The <a href="/free-audit/">free audit</a> reviews your profile and the pages that should bring the calls.</p>
 </GuidePage>

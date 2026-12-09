@@ -1,5 +1,6 @@
 ---
 import GuidePage from '../components/GuidePage.astro';
+import FlowDiagram from '../components/FlowDiagram.astro';
 
 const faqs = [
   { q: "Is a freelance SEO consultant cheaper than an agency?", a: "Usually on the hourly rate, yes. The 2026 UK price guides I read quote freelancers at roughly £40 to £150 an hour and agencies at roughly £100 to £300, and the ranges overlap. The monthly totals overlap even more, so compare what each quote includes, not only the price." },
@@ -18,11 +19,11 @@ const faqs = [
   headline="SEO agency or consultant: which should a Surrey business hire?"
   eyebrow="Hiring guide, checked 9 December 2026"
   crumbs={[{ label: "SEO agency or consultant" }]}
-  lead="Hire an agency when you need a team on many channels at once. Hire a consultant when you want one named person who does the work and answers your calls. Here is how to tell which you are."
+  lead="Hire an agency when you need a team on many channels at once. Hire a consultant when you want one named person who does the work and answers your calls."
   points={[
     "The biggest practical difference is who does the work: a named person, or a team behind an account manager.",
     "UK price guides quote freelancers at about £40 to £150 an hour and agencies at about £100 to £300; both are sellers' price lists.",
-    "Small-business monthly SEO in 2026 guides runs from about £500 to £3,000 whichever you hire.",
+    "The 2026 UK price guides put small-business SEO at about £500 to £3,000 a month, whoever you hire.",
     "Check three things in any quote: named deliverables, contract exit terms and who owns your accounts.",
     "I am a solo consultant, so I am not neutral. The checklist below works whoever you pick.",
   ]}
@@ -40,7 +41,6 @@ const faqs = [
 
   <h2>The short answer for Surrey businesses</h2>
   <p>Most small and mid-size Surrey businesses need one thing: more enquiries from search. That job is usually a handful of pages, a tidy site, a good Google Business Profile and steady reporting. One experienced person can do all of it. An agency earns its fee when you need search, paid ads, social media and design under one roof, or when the work is too large for one pair of hands.</p>
-  <p>I am a solo consultant, so I have an interest in this question. I have written the comparison so you can use it to judge any provider, me included.</p>
 
   <h2>Side by side: who does the work, cost, contract and speed</h2>
   <div class="not-prose overflow-x-auto my-6">
@@ -60,7 +60,8 @@ const faqs = [
   <p class="text-sm text-text-muted">Rates come from the UK price guides listed on <a href="/cost/#where-these-numbers-come-from">my SEO cost page</a>, read 7 November 2026. Every source sells SEO, so treat them as asking prices. The rest of the table is my own view of how the two models usually differ.</p>
 
   <h2>What a consultant costs in the UK, and what I charge</h2>
-  <p>The 2026 guides put small-business SEO at about £500 to £3,000 a month, and one that read 45 published UK prices found a middle of £799 a month in June 2026. My plans are Starter at £500, Growth at £1,000, Premium at £2,000 and Enterprise from £3,500. One-off audits are £400 for AI search, £500 for technical and £750 for a comprehensive review. I am not VAT-registered, so no VAT is added. The full list is on my <a href="/pricing/">pricing page</a> and the sources are on my <a href="/cost/">UK SEO cost guide</a>.</p>
+  <p>The 2026 guides put small-business SEO at about £500 to £3,000 a month, and a June 2026 review of 45 published UK prices by Whito found a median of £799 a month. My plans are Starter at £500, Growth at £1,000, Premium at £2,000 and Enterprise from £3,500. One-off audits are £400 for AI search, £500 for technical and £750 for a comprehensive review. I am not VAT-registered, so no VAT is added.</p>
+  <p>The full list is on my <a href="/pricing/">pricing page</a>.</p>
 
   <h2>When an agency is the better choice</h2>
   <ul>
@@ -78,22 +79,24 @@ const faqs = [
     <li><strong>You prefer short commitments</strong> and clear exit terms.</li>
   </ul>
 
-  <h2>Five questions to ask either one before you sign</h2>
+  <FlowDiagram title="Which fits you?" steps={[{ t: "How many channels?", d: "Search only points to a consultant; search plus ads and social points to an agency" }, { t: "How many hands?", d: "A contained job suits one person; hundreds of pages or locations may need a team" }, { t: "Do you need cover?", d: "If a backup must always be on hand, ask an agency who it is" }]} caption="My own rule of thumb, not a standard." />
+
+  <h2>Three questions to ask either one before you sign</h2>
   <ol>
-    <li><strong>Who will do the work on my site, and how many hours a month will they spend?</strong> A good answer is a name and a number.</li>
-    <li><strong>Which of my pages will you change first, and why?</strong> A good answer points at your own data, not a standard package.</li>
-    <li><strong>How will we count enquiries?</strong> Ask for call tracking or a form event set up before work starts.</li>
+    <li><strong>Who will do the work on my site, and for how many hours a month?</strong> A good answer is a name and a number.</li>
     <li><strong>Who owns the accounts?</strong> Search Console, Analytics and Google Business Profile should be in your name from day one.</li>
     <li><strong>What does it cost to leave?</strong> Ask for the notice period in writing.</li>
   </ol>
-  <p>More detail on spotting weak answers is in my guide on <a href="/how-to-choose-an-seo-consultant/">how to choose an SEO consultant</a>.</p>
+  <p>Nine more, with what a good and a weak answer sounds like, are in my guide on <a href="/how-to-choose-an-seo-consultant/">how to choose an SEO consultant</a>.</p>
 
   <h2>Do not buy a ranking promise from anyone</h2>
   <p>No agency, freelancer or consultant controls Google. A guaranteed position tells you how the seller works, not what you will get. Judge providers on the work they will do, the data they will report and the enquiries you can count.</p>
 
   <h2>Where AI search fits in</h2>
-  <p>People now ask ChatGPT and Google's AI answers who to hire. Whoever you pick should be able to say what they do about it, and the answer should sound like good search work: clear pages, accurate facts and mentions on credible sites. My view is in the <a href="/generative-engine-optimisation/">generative engine optimisation guide</a>.</p>
+  <p>People now ask ChatGPT and Google's AI answers who to hire. Whoever you pick should be able to say what they do about it, and the answer should sound like good search work: clear pages, accurate facts and mentions on credible sites.</p>
+  <p>My view is in the <a href="/generative-engine-optimisation/">generative engine optimisation guide</a>.</p>
 
   <h2>Next step</h2>
-  <p>If you want to see how I work before deciding, ask for the <a href="/free-audit/">free audit</a>. It covers technical health, local visibility and your Google Business Profile, and gives you a factual starting point. If you would rather compare costs first, read the <a href="/pricing/">pricing page</a>.</p>
+  <p>Tell me what you need from search and who would do the work, and I will say within one working day whether I am the right fit or an agency would suit you better.</p>
+  <p>If you want to see how I work first, ask for the <a href="/free-audit/">free audit</a>. It covers technical health, local visibility and your Google Business Profile, and gives you a factual starting point.</p>
 </GuidePage>

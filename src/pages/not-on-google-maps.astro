@@ -5,8 +5,8 @@ import FlowDiagram from '../components/FlowDiagram.astro';
 const faqs = [
   { q: "Why is my business not showing on Google Maps?", a: "Either the listing is missing (never verified, suspended, marked closed, merged or lost access) or it exists and is not ranking (wrong category, a pending edit, a hidden address, weak reviews or strong competitors). The test at the top of this page tells you which in two minutes." },
   { q: "Should I create a new listing if mine has gone?", a: "No. A second listing for the same business can be treated as a duplicate and make things worse. Find the existing listing, claim or recover it, and only start a new one if you are sure none exists." },
-  { q: "How long does Google take to verify a business?", a: "It varies by method. Some methods are instant, others take several days. If a request is stuck for more than a week, check that the name and address match your website exactly and follow Google's help page for the stuck status." },
-  { q: "Can I show on Maps without a shop front?", a: "Yes, if you travel to customers. Set up as a service-area business, remove the address from the profile and list the areas you serve. Google's rules do not allow a fake address." },
+  { q: "How long does Google take to verify a business?", a: "It varies by method. Some methods are instant, others take several days. If a request looks stuck, check the status message in your profile and that the name and address match your website exactly." },
+  { q: "Can I show on Maps without a shop front?", a: "Yes, if you travel to customers. Set up as a service-area business, remove the address from the profile and list the areas you serve. Google's guidelines for representing your business do not allow a made-up address." },
   { q: "Why do I show on my phone but not on a friend's?", a: "Local results depend on where the searcher is, so results change with location. Check from a few places and with a tool that shows results from set locations rather than trusting one phone." },
   { q: "My profile is there but a competitor outranks me. Why?", a: "Google's three local factors are relevance, distance and prominence. You cannot change how far away you are, so work on categories, services, reviews and your website's local pages." },
   { q: "Can you check my listing for me?", a: "Yes. Ask for the free local check below and I will tell you whether the listing is missing or just not ranking, and what to do first." },
@@ -17,7 +17,7 @@ const rows = [
   { s: "It says 'temporarily closed' or has wrong hours", c: "Hours or status were never updated", f: "Update hours, including bank holidays" },
   { s: "My name search works but service searches do not", c: "Wrong or missing categories and services", f: "Set the main category to your main service; add the rest as services" },
   { s: "I have a profile but no address shows", c: "Set as a service-area business with a hidden address", f: "This is correct if you travel to customers; check areas are listed" },
-  { s: "Edits I made have not appeared", c: "Updates pending review", f: "Wait a few days; check for a message in the profile" },
+  { s: "Edits I made have not appeared", c: "Updates pending review", f: "Check for a message in the profile; Google gives no fixed review time" },
   { s: "A competitor shows above me everywhere", c: "More reviews, closer to the searcher, stronger website", f: "Improve reviews, services, photos and local pages" },
   { s: "Two listings for my business", c: "A duplicate created in the past", f: "Claim the right one and report the duplicate; do not add a third" },
 ];
@@ -59,10 +59,10 @@ const rows = [
   <FlowDiagram title="Which problem do I have?" steps={[{ t: "Name search", d: "Nothing shows: the listing is missing" }, { t: "Name shows", d: "But not the service search: ranking problem" }, { t: "Both show", d: "Check position, reviews and categories" }]} caption="Start here, then use the table below." />
 
   <h2>If the listing is gone</h2>
-  <p>Common reasons are: it was never verified, Google suspended it for a guideline problem, it was marked permanently closed, it merged with another listing or you lost access to the Google account that owned it. Open the profile manager and read any message first. It usually says what Google needs. Follow the recovery or verification steps in Google's help pages and keep your business name and address identical to your website.</p>
+  <p>Common reasons are: it was never verified, Google suspended it for a guideline problem, it was marked permanently closed, it merged with another listing or you lost access to the Google account that owned it. Open the profile manager and read any message first. It usually says what Google needs. Follow the recovery or verification steps in <a href="https://support.google.com/business/answer/7107242" target="_blank" rel="noopener noreferrer">Google Business Profile help</a> and keep your business name and address identical to your website.</p>
 
   <h2>If it is there but not showing</h2>
-  <p>A profile with the wrong main category will show for the wrong searches. Pending edits can sit unseen for days. A hidden address is normal for a service-area business and does not mean something is broken. After those checks, the cause is competition: Google's three local factors are relevance, distance and prominence, and the nearest, best-reviewed and best-matched business tends to win.</p>
+  <p>A profile with the wrong main category will show for the wrong searches. Google does not publish a review time for edits, and they can sit unseen for days. A hidden address is normal for a service-area business and does not mean something is broken. After those checks, the cause is competition: Google's three local factors are relevance, distance and prominence, and the nearest, best-reviewed and best-matched business tends to win.</p>
 
   <h2>Symptom, cause and fix</h2>
   <div class="not-prose overflow-x-auto my-6">
@@ -80,14 +80,16 @@ const rows = [
   <h2>What not to do</h2>
   <ul>
     <li><strong>Do not create a new listing</strong> for a business that already has one.</li>
-    <li><strong>Do not use a made-up address</strong> or a virtual office you do not use.</li>
+    <li><strong>Do not use a made-up address</strong> or a virtual office you do not use. Google sets this out in its <a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener noreferrer">guidelines for representing your business</a>.</li>
     <li><strong>Do not stuff keywords into the business name.</strong> It must be the name customers know you by.</li>
     <li><strong>Do not buy reviews.</strong> It breaks Google's rules and can get the profile suspended.</li>
   </ul>
 
   <h2>How to stop it happening again</h2>
-  <p>Keep two people with access, use a shared business email rather than a personal one and put a reminder in the diary to check the profile monthly. Reply to reviews, update hours before every bank holiday and keep the name, address and phone number the same everywhere online. My <a href="/local-seo/">local SEO service</a> covers this each month and the <a href="/tools/local-seo-checklist/">local SEO checklist</a> lets you do it yourself.</p>
+  <p>Keep two people with access, use a shared business email rather than a personal one and put a reminder in the diary to check the profile monthly. Reply to reviews, update hours before every bank holiday and keep the name, address and phone number the same everywhere online.</p>
+  <p>My <a href="/local-seo/">local SEO service</a> covers this each month.</p>
 
-  <h2>Next step</h2>
-  <p>Send me your business name and town through the form. I will check the listing and say whether it is missing or just not ranking, and what to do first. A <a href="/free-audit/">full free audit</a> adds your website.</p>
+  <h2>What to send me</h2>
+  <p>Send me your business name and town through the form below. I will tell you within one working day whether the listing is missing or just not ranking.</p>
+  <p>A <a href="/free-audit/">full free audit</a> adds your website to the check.</p>
 </GuidePage>
