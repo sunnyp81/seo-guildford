@@ -1,0 +1,80 @@
+---
+// Shared shell for guide, comparison and sector pages. Page-specific prose goes in the default slot.
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import ContactForm from './ContactForm.astro';
+
+interface Crumb { label: string; href?: string; }
+interface Fact { k: string; v: string; href?: string; }
+interface Faq { q: string; a: string; }
+interface Props {
+  path: string;
+  title: string;
+  description: string;
+  headline: string;
+  eyebrow: string;
+  crumbs: Crumb[];
+  lead: string;
+  points: string[];
+  facts?: Fact[];
+  faqs: Faq[];
+  formEyebrow?: string;
+  formHeading: string;
+  formSubject: string;
+  cta?: { href: string; label: string };
+  published?: string;
+  checked?: string;
+}
+const {
+  path, title, description, headline, eyebrow, crumbs, lead, points, facts = [], faqs,
+  formEyebrow = "Free audit", formHeading, formSubject,
+  cta = { href: "/free-audit/", label: "Get a free audit first" },
+  published = "2026-12-09", checked = "9 December 2026",
+} = Astro.props;
+const url = `https://seo-guildford.uk${path}`;
+const org = { "@type": "Organization", "name": "SEO Guildford", "url": "https://seo-guildford.uk" };
+const schema = [
+  {
+    "@context": "https://schema.org", "@type": "Article", "headline": headline, "description": description,
+    "datePublished": published, "dateModified": published, "mainEntityOfPage": url,
+    "image": "https://seo-guildford.uk/og.png", "author": org,
+    "publisher": { ...org, "logo": { "@type": "ImageObject", "url": "https://seo-guildford.uk/og.png" } }
+  },
+  {
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://seo-guildford.uk/" },
+      ...crumbs.map((c, i) => ({ "@type": "ListItem", "position": i + 2, "name": c.label, "item": c.href ? `https://seo-guildford.uk${c.href}` : url }))
+    ]
+  },
+  {
+    "@context": "https://schema.org", "@type": "FAQPage",
+    "mainEntity": faqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+  }
+];
+---
+<Base title={title} description={description} canonical={url} ogType="article" schema={schema}>
+  <PageHero eyebrow={eyebrow} crumbs={crumbs} lead={lead} cta={cta} checked={checked}
+    glance={{ heading: "At a glance", points, facts }}>
+    <Fragment slot="title"><slot name="title" /></Fragment>
+  </PageHero>
+
+  <article class="doc">
+    <div class="prose">
+      <slot />
+
+      <h2>Frequently asked questions</h2>
+      <div class="not-prose">
+        {faqs.map((f) => (
+          <details class="faq-item">
+            <summary>{f.q}</summary>
+            <div class="faq-answer"><p>{f.a}</p></div>
+          </details>
+        ))}
+      </div>
+      <p class="text-sm text-text-muted">Written by SEO Guildford, a trading name of ND Media Ltd. I sell SEO, so weigh my advice with that in mind. Last checked {checked}.</p>
+    </div>
+
+    <ContactForm eyebrow={formEyebrow} heading={formHeading} subject={formSubject} />
+  </article>
+</Base>

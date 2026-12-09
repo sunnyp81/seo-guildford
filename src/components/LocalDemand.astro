@@ -1,0 +1,25 @@
+---
+// Own visual from the Guildford Google Ads data on /cost-per-click/: monthly Guildford searches and average click price.
+import data from '../data/guildford-cpc.json';
+interface Props { services: string[]; title?: string; }
+const { services, title = "What Guildford searchers look for, and what advertisers pay per click" } = Astro.props;
+const rows = services
+  .map((s) => data.rows.find((r) => r.service === s))
+  .filter((r): r is NonNullable<typeof r> => !!r);
+const maxSearches = Math.max(...rows.map((r) => r.searches), 1);
+const gbp = (n: number | null) => (n === null ? "no click price" : "£" + n.toFixed(2));
+---
+<figure class="not-prose my-8 bg-glass border border-border rounded p-4 md:p-6">
+  <figcaption class="font-bold mb-3" style="color:var(--color-brand)">{title}</figcaption>
+  <ul class="hbars" aria-label={title}>
+    {rows.map((r) => (
+      <li>
+        <span class="hb-label">{r.keyword}<em>{r.searches.toLocaleString("en-GB")} searches a month, {gbp(r.cpc)} a click</em></span>
+        <span class="hb-track" role="img" aria-label={`${r.keyword}: ${r.searches} searches a month, average click price ${gbp(r.cpc)}`}>
+          <span class="hb-fill" style={`left:0;width:${Math.max(1.5, (r.searches / maxSearches) * 100)}%`}></span>
+        </span>
+      </li>
+    ))}
+  </ul>
+  <p class="text-sm text-text-muted mt-3">Source: Google Ads keyword data via DataForSEO, searchers located in Guildford, October 2025 to September 2026, pulled 9 November 2026. The bar shows monthly searches; the figure is the average Google Ads click price. Full table and method on <a href="/cost-per-click/">the Guildford click price page</a>.</p>
+</figure>

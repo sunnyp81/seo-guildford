@@ -1,0 +1,67 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import LocalDemand from '../../components/LocalDemand.astro';
+import FlowDiagram from '../../components/FlowDiagram.astro';
+
+const faqs = [
+  { q: "How do clients find an accountant online?", a: "They search for a need, such as a tax return, bookkeeping, payroll or setting up a limited company, often with the town name. Pages that match one need each work better than one page listing every service." },
+  { q: "When is the busiest time of year?", a: "Search for tax return help rises towards the January self-assessment deadline, and company year-ends and VAT dates create smaller peaks. Publish and improve pages a few months ahead, not in the peak." },
+  { q: "Should I write for a specific niche?", a: "Often yes. Landlords, contractors, online sellers and new limited companies each search differently. A page written for one group can beat a general accountancy page." },
+  { q: "Do professional bodies set rules for advertising?", a: "Bodies such as ICAEW and ACCA publish rules and guidance for their members, and the ASA covers advertising claims. Check your own body's current guidance and agree wording with your compliance lead." },
+  { q: "How long does SEO take for an accountancy practice?", a: "Plan on three months to see the right pages improving and six to judge enquiries. Seasonal work means a year gives a fairer picture." },
+  { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400." },
+];
+---
+<GuidePage
+  path="/industries/accountants/"
+  title="SEO for Accountants in Guildford and Surrey"
+  description="SEO for accountants: service pages by need, niche pages, seasonal planning, local reviews and professional-body rules, with Guildford search and click-price data."
+  headline="SEO for accountants: the searches that turn into clients"
+  eyebrow="Sector guide, checked 9 December 2026"
+  crumbs={[{ label: "Industries", href: "/industries/" }, { label: "SEO for accountants" }]}
+  lead="Clients search for the job they need doing. A practice wins them with one clear page per service, pages written for specific kinds of client and a calendar built around the tax year."
+  points={[
+    "One page per need: tax returns, bookkeeping, payroll, company set-up and year-end accounts.",
+    "Niche pages for landlords, contractors and online sellers can beat a general accountancy page.",
+    "Guildford has 70 searches a month for 'accountants guildford' and an average Google Ads click of £12.12.",
+    "Demand peaks before the January self-assessment deadline; prepare pages months earlier.",
+    "Plans from £500 a month; a free audit is the first step.",
+  ]}
+  facts={[
+    { k: "Guildford searches, 'accountants guildford'", v: "70 a month" },
+    { k: "Average Google Ads click", v: "£12.12" },
+    { k: "Bodies to check", v: "ICAEW, ACCA", href: "https://www.icaew.com/" },
+    { k: "Plans from", v: "£500 a month" },
+  ]}
+  faqs={faqs}
+  formHeading="Get a free audit for your practice"
+  formSubject="SEO Guildford: accountant SEO enquiry"
+>
+  <Fragment slot="title">SEO for <span class="mark">accountants</span>: the searches that turn into clients</Fragment>
+
+  <h2>What accountancy searchers want</h2>
+  <p>An accountant is chosen after a specific need appears: a tax return due, a business starting or a bookkeeper leaving. The search names the need and often the town. Guildford's local volume is small, and the price advertisers pay for it tells you the clients are valuable.</p>
+  <LocalDemand services={["accountants", "solicitors", "conveyancing"]} title="Accountants against other professional searches in Guildford" />
+  <p>A click for 'accountants guildford' costs about £12.12 on average, more than for 'solicitors guildford' at £8.03. See the <a href="/cost-per-click/">Guildford click price data</a> for the full list.</p>
+
+  <h2>Service pages by need</h2>
+  <p>Each service gets a page that says who it is for, what is included, how it is priced if you are able to say, and what happens next. Tax returns, bookkeeping, payroll and company formation each answer a different question. A single "services" page cannot do all of them.</p>
+
+  <h2>Niche pages</h2>
+  <p>Landlords, contractors, online sellers and new limited companies ask different questions and need different reassurance. If you already work with a group, a page written for them is easier to rank and more convincing to read. I only write niche pages where you can confirm that you serve the group.</p>
+
+  <h2>Seasonal planning</h2>
+  <FlowDiagram title="Work ahead of the peaks" steps={[{ t: "Autumn", d: "Improve tax return and self-assessment pages" }, { t: "January", d: "Peak demand; keep pages and profile current" }, { t: "Spring", d: "Year-end and VAT content" }, { t: "Summer", d: "Review results and plan new pages" }]} caption="Publish before demand rises, not during it. Timings are a planning guide." />
+
+  <h2>Local visibility and reviews</h2>
+  <p>Many clients choose from the map results and the reviews beside them. A complete Business Profile, honest reviews and replies matter. See <a href="/local-seo/">local SEO</a> and the <a href="/not-on-google-maps/">Google Maps check</a>.</p>
+
+  <h2>Trust and professional-body signals</h2>
+  <p>Membership of a professional body, named partners and clear contact details help clients trust you. The <a href="https://www.icaew.com/" target="_blank" rel="noopener noreferrer">ICAEW</a> and <a href="https://www.accaglobal.com/" target="_blank" rel="noopener noreferrer">ACCA</a> publish guidance for their members, and the <a href="https://www.asa.org.uk/" target="_blank" rel="noopener noreferrer">ASA</a> covers advertising claims. I only publish facts you confirm and follow wording your compliance lead approves.</p>
+
+  <h2>Prices and results</h2>
+  <p>A technical audit is £500 and a comprehensive audit is £750. Monthly plans start at £500. I am not VAT-registered. See <a href="/pricing/">pricing</a>. Judge the work after three months and enquiries after six, ideally across a tax year.</p>
+
+  <h2>Next step</h2>
+  <p>Ask for the <a href="/free-audit/">free audit</a>.</p>
+</GuidePage>

@@ -1,0 +1,73 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import LocalDemand from '../../components/LocalDemand.astro';
+import ChecklistFigure from '../../components/ChecklistFigure.astro';
+
+const faqs = [
+  { q: "How do patients find a dentist online?", a: "Mostly by searching the treatment or the situation plus the town: dentist, emergency dentist, orthodontist or a named treatment. They compare profiles, reviews and a few websites before ringing." },
+  { q: "Should each treatment have its own page?", a: "Yes. Implants, orthodontics, whitening and emergency care answer different questions and different fears. One page per treatment lets each page be specific and helpful." },
+  { q: "Can a practice show before and after photos or claims?", a: "Advertising rules apply, including the GDC's standards and the ASA's guidance on claims and imagery. Check the current rules and agree wording with the practice owner. I do not write clinical claims." },
+  { q: "Can I reply to patient reviews?", a: "Yes, but never confirm that someone is a patient or discuss their care in public. Keep replies short and general, and invite the person to contact the practice." },
+  { q: "How should NHS and private services be shown?", a: "State clearly which treatments are NHS and which are private, and say whether you are accepting new NHS patients, so people are not misled. Only publish what the practice confirms." },
+  { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400." },
+];
+---
+<GuidePage
+  path="/industries/dentists-and-clinics/"
+  title="SEO for Dentists and Clinics in Guildford"
+  description="SEO for dental practices and clinics: treatment pages, reviews, emergency searches, GDC and ASA rules to respect, and Guildford search and click-price data."
+  headline="SEO for dentists and clinics: how patients find a practice"
+  eyebrow="Sector guide, checked 9 December 2026"
+  crumbs={[{ label: "Industries", href: "/industries/" }, { label: "SEO for dentists and clinics" }]}
+  lead="Patients search for a treatment or an emergency, then compare a few profiles. A practice wins with a page for each treatment, honest reviews and a site that reassures before the first call."
+  points={[
+    "One page per treatment: implants, orthodontics, whitening and emergency care each answer different worries.",
+    "'Dentist guildford' has 480 searches a month and 'orthodontist guildford' 720; the orthodontist click costs about £9.01.",
+    "'Emergency dentist guildford' clicks cost about £16.02, so organic visibility there saves real money.",
+    "The GDC and the ASA set rules on dental advertising; check them and agree wording first.",
+    "Plans from £500 a month; a free audit comes first.",
+  ]}
+  facts={[
+    { k: "'Dentist Guildford' searches", v: "480 a month" },
+    { k: "'Orthodontist Guildford' searches", v: "720 a month" },
+    { k: "Emergency dentist click", v: "About £16.02" },
+    { k: "Regulator", v: "GDC", href: "https://www.gdc-uk.org/" },
+  ]}
+  faqs={faqs}
+  formHeading="Get a free audit for your practice"
+  formSubject="SEO Guildford: dentist and clinic SEO enquiry"
+>
+  <Fragment slot="title">SEO for <span class="mark">dentists and clinics</span>: how patients find a practice</Fragment>
+
+  <h2>What a new patient is worth, and what they search</h2>
+  <p>A new patient can stay with a practice for years, so a small number of well-found treatment pages can matter more than a large traffic figure. Guildford's searches show how people ask.</p>
+  <LocalDemand services={["dentist", "orthodontist", "emergency dentist", "optician"]} title="Health searches in Guildford: monthly volume and average click price" />
+  <p>The same data is on my <a href="/cost-per-click/">Guildford click price page</a>.</p>
+
+  <h2>How patients search</h2>
+  <ul>
+    <li><strong>Emergency:</strong> urgent, mobile, often out of hours; the phone number and opening hours must be right.</li>
+    <li><strong>Routine:</strong> check-ups and hygiene; the decision is local, reviews and convenience.</li>
+    <li><strong>Treatments:</strong> implants, braces, whitening; these searches are long and cautious, and need a detailed page.</li>
+    <li><strong>NHS or private:</strong> say clearly what you offer, so the right people ring.</li>
+  </ul>
+
+  <h2>One page per treatment</h2>
+  <p>Each treatment page covers what it is, who it suits, what happens at each visit, how long it takes, any risks stated plainly and how to book. The practice confirms every clinical statement. I handle structure, headings, internal links and technical set-up. I do not write clinical claims.</p>
+
+  <h2>Google profile and reviews</h2>
+  <p>The profile needs the right main category, the treatments listed, accurate hours and a working booking link. Ask patients for reviews after a visit. Replies should never confirm that someone is a patient or discuss their treatment. See <a href="/local-seo/">local SEO</a>.</p>
+
+  <h2>Rules to respect</h2>
+  <p>The General Dental Council publishes standards for advertising, and the Advertising Standards Authority covers claims and images. Read the current versions at the <a href="https://www.gdc-uk.org/" target="_blank" rel="noopener noreferrer">GDC</a> and the <a href="https://www.asa.org.uk/" target="_blank" rel="noopener noreferrer">ASA</a>. I do not provide compliance advice. I build the pages to wording the practice has approved.</p>
+  <ChecklistFigure title="Before a treatment page goes live" items={["Clinical text checked by the dentist", "Prices or 'from' prices confirmed", "NHS or private status stated", "No unsupported claims about results", "Photos used with written consent", "Booking and phone details tested on mobile"]} caption="I publish only what the practice confirms." />
+
+  <h2>Booking and call tracking on mobile</h2>
+  <p>Most dental searches happen on a phone. A tap-to-call button and a short booking form near the top of each page make the next step easy. I set up call and form tracking so you can see which pages produce appointments.</p>
+
+  <h2>Cost and timescale</h2>
+  <p>A technical audit is £500 and a comprehensive audit is £750. Monthly plans start at £500. I am not VAT-registered. See <a href="/pricing/">pricing</a>. Judge the work after three months and enquiries after six.</p>
+
+  <h2>Next step</h2>
+  <p>Ask for the <a href="/free-audit/">free audit</a>.</p>
+</GuidePage>

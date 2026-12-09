@@ -1,0 +1,71 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import LocalDemand from '../../components/LocalDemand.astro';
+import ChecklistFigure from '../../components/ChecklistFigure.astro';
+
+const faqs = [
+  { q: "How do parents find a tutor online?", a: "They search for the subject and level plus a place, such as GCSE maths tutor or 11 plus tuition, then check reviews, qualifications and whether the tutor is checked and experienced with their child's age." },
+  { q: "Should I have a page for every subject?", a: "Yes. One page for each subject and level you teach, each describing how you work, who it suits and how to book. One page listing everything is much weaker." },
+  { q: "What trust signals matter most?", a: "Current DBS check, qualifications, teaching experience and real reviews. Show only what you hold and can prove." },
+  { q: "Can an online tutor compete with local ones?", a: "Yes, with pages written for the subject and level rather than the town. A tutor who works online can serve families outside Surrey." },
+  { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400. A solo tutor may prefer a one-off review of the site and profile." },
+];
+---
+<GuidePage
+  path="/industries/schools-and-tutors/"
+  title="SEO for Tutors and Small Schools in Guildford"
+  description="SEO for tutors, nurseries and small schools: subject pages, trust signals, Google profile for home-based tutors, booking pages and Guildford search data."
+  headline="SEO for tutors: how parents find a tutor"
+  eyebrow="Sector guide, checked 9 December 2026"
+  crumbs={[{ label: "Industries", href: "/industries/" }, { label: "SEO for tutors and schools" }]}
+  lead="Parents search for the subject and level, then check who they can trust. A tutor wins with a page for each subject, clear safeguarding and qualification details, and a simple way to book."
+  points={[
+    "Make one page per subject and level: GCSE maths, A-level chemistry, 11 plus.",
+    "Guildford search for 'tutor guildford' is small at 10 a month, so subject pages and online reach matter more than the town.",
+    "Show a current DBS check, qualifications and real reviews, but only what you hold.",
+    "A home-based or online tutor can run a service-area profile.",
+    "A simple booking page turns interest into lessons.",
+  ]}
+  facts={[
+    { k: "'Tutor Guildford' searches", v: "10 a month" },
+    { k: "'Nursery Guildford' searches", v: "140 a month" },
+    { k: "Average click, tutor", v: "£4.85" },
+    { k: "Plans from", v: "£500 a month" },
+  ]}
+  faqs={faqs}
+  formHeading="Get a free audit for your tutoring business"
+  formSubject="SEO Guildford: tutor SEO enquiry"
+>
+  <Fragment slot="title">SEO for <span class="mark">tutors</span>: how parents find a tutor</Fragment>
+
+  <h2>How parents search</h2>
+  <p>Searches for a tutor in Guildford are tiny when measured by town alone. The searches that count name a subject and a level, so a tutor's pages should be built around those.</p>
+  <LocalDemand services={["tutor", "nursery", "driving instructor"]} title="Education searches in Guildford: monthly volume and average click price" />
+  <p>The data comes from my <a href="/cost-per-click/">Guildford click price page</a>. Small numbers show why one town-only page is not enough.</p>
+
+  <h2>One page per subject and level</h2>
+  <p>Write a page for each of: GCSE maths, GCSE English, A-level subjects, 11 plus and so on. Each says who it suits, what a lesson looks like, how you track progress, your availability and the price if you wish to say. I only write about what you teach.</p>
+
+  <h2>Trust signals, only if confirmed</h2>
+  <ChecklistFigure title="What parents look for" items={["A current DBS check, with its date", "Qualifications and subjects taught", "Years of teaching experience", "Reviews from real parents", "Clear lesson location or online set-up", "A named person and photo you are happy to share"]} caption="Only show what you hold." />
+  <p>Government guidance explains <a href="https://www.gov.uk/government/organisations/disclosure-and-barring-service" target="_blank" rel="noopener noreferrer">DBS checks</a>; show yours accurately.</p>
+
+  <h2>Google profile for a home-based or online tutor</h2>
+  <p>If you teach at home, remove your address and list the areas you cover. For online teaching, say so in the profile and on the pages. See <a href="/local-seo/">local SEO</a>.</p>
+
+  <h2>A booking page that converts</h2>
+  <p>One short page with the subjects, the times you have free, the price and a form. Parents should be able to book a first lesson in under a minute.</p>
+
+  <h2>A simple monthly plan for a solo tutor</h2>
+  <ul>
+    <li>Ask every family for a review after a term.</li>
+    <li>Add one new page or update one old page each month.</li>
+    <li>Check the profile and the booking form work on a phone.</li>
+  </ul>
+
+  <h2>Cost and timescale</h2>
+  <p>A technical audit is £500 and monthly plans start at £500. I am not VAT-registered. See <a href="/pricing/">pricing</a>.</p>
+
+  <h2>Next step</h2>
+  <p>Ask for the <a href="/free-audit/">free audit</a>.</p>
+</GuidePage>

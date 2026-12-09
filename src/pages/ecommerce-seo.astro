@@ -1,0 +1,73 @@
+---
+import GuidePage from '../components/GuidePage.astro';
+import FlowDiagram from '../components/FlowDiagram.astro';
+import ChecklistFigure from '../components/ChecklistFigure.astro';
+
+const faqs = [
+  { q: "What is ecommerce SEO?", a: "Ecommerce SEO is the work that gets an online shop's category pages, product pages and guides found in search, so the right shoppers arrive and can buy. It combines technical fixes, page improvements and content." },
+  { q: "Which pages bring the most sales?", a: "Usually category pages and the best-selling product pages, not the homepage. Start with the pages that already earn impressions in Search Console and the products with the best margin." },
+  { q: "Why do filters cause SEO problems?", a: "Filters can create thousands of near-identical URLs that waste crawling and split ranking signals. The fix is deciding which filtered pages deserve to exist and keeping the rest out of the index." },
+  { q: "Do I need product schema?", a: "Product structured data helps Google understand price, availability and reviews, and is a requirement for some Google shopping features. It must match what the page shows. Marking up reviews you do not display breaks Google's rules." },
+  { q: "Do you work on my platform?", a: "I work on the common shop platforms at the level of templates, titles, structured data and indexing controls. Tell me the platform in your enquiry and I will say plainly what I can and cannot change." },
+  { q: "How long before I see sales?", a: "Technical fixes can show in Search Console within weeks. Revenue from search usually takes three to six months to judge. I report on orders and revenue where you give me access to analytics, not just rankings." },
+  { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400. A shop with thousands of products usually needs the audit first so the plan is built around the real problems." },
+];
+---
+<GuidePage
+  path="/ecommerce-seo/"
+  title="Ecommerce SEO Consultant for UK Online Shops"
+  description="Ecommerce SEO for UK shops: category and product pages, filters, structured data, Merchant Center checks and buying guides, with prices and a 90-day plan."
+  headline="Ecommerce SEO for UK online shops"
+  eyebrow="Service guide, checked 9 December 2026"
+  crumbs={[{ label: "Ecommerce SEO" }]}
+  lead="Ecommerce SEO is about revenue first and rankings second. I fix the category and product pages that should sell, the technical problems that hide them, and the content that helps shoppers choose."
+  points={[
+    "Category pages and best sellers usually earn the most; start there, not with the homepage.",
+    "Filters, sort orders and duplicate products are the commonest technical drains on a shop's search visibility.",
+    "Product structured data must match the visible page, and feeds in Merchant Center must match both.",
+    "Buying guides and comparison pages bring shoppers who are still deciding.",
+    "The first 90 days: audit, fix the biggest blockers, then improve the top pages one by one.",
+  ]}
+  facts={[
+    { k: "Start with", v: "Top category and product pages" },
+    { k: "Judge results after", v: "3 to 6 months" },
+    { k: "Audits from", v: "£400" },
+    { k: "Monthly plans from", v: "£500" },
+  ]}
+  faqs={faqs}
+  formHeading="Get a free shop audit"
+  formSubject="SEO Guildford: ecommerce SEO enquiry"
+>
+  <Fragment slot="title">Ecommerce SEO for <span class="mark">UK online shops</span></Fragment>
+
+  <h2>Revenue first, rankings second</h2>
+  <p>A shop does not need to rank for everything. It needs to rank for the searches that end in a purchase, on pages that make buying easy. Before touching the site I look at which categories and products earn money and which pages already have search demand. That list sets the order of work.</p>
+  <p>I work with shops anywhere in the UK. A Surrey address helps when we meet, but the work is done remotely.</p>
+
+  <h2>What I fix on category and product pages</h2>
+  <ul>
+    <li><strong>Category pages:</strong> a clear title and heading, a short helpful intro, sensible internal links to subcategories and best sellers, and copy that answers what shoppers ask.</li>
+    <li><strong>Product pages:</strong> unique titles and descriptions, real specifications, delivery and returns information and reviews shown on the page.</li>
+    <li><strong>Variants:</strong> deciding whether colours and sizes share one page or have their own, so the pages do not compete.</li>
+    <li><strong>Out-of-stock products:</strong> keeping the page, redirecting or retiring it, depending on whether it will return.</li>
+  </ul>
+
+  <h2>Technical problems that cost shops sales</h2>
+  <FlowDiagram title="How a filter problem builds" steps={[{ t: "Filters", d: "Size, colour and price create new URLs" }, { t: "Duplicates", d: "Thousands of near-identical pages are crawlable" }, { t: "Wasted crawling", d: "Google spends time on pages that cannot rank" }, { t: "Fix", d: "Keep the useful filtered pages, block the rest" }]} caption="A common pattern in shops with faceted navigation." />
+  <p>The same audit checks crawl and indexing, page speed on mobile, duplicate products, broken internal links and redirect chains left by past migrations. I use Search Console to see which pages Google has and has not indexed. Anything that cannot be fixed in the shop's settings goes into a clear instruction for your developer.</p>
+
+  <h2>Product schema and Merchant Center feeds</h2>
+  <p>Product structured data tells Google a product's price, availability and ratings. It must match what visitors see on the page. If you run Google Merchant Center, the feed must match both. A mismatch can get products disapproved. I check the three sources against each other and write down every difference.</p>
+
+  <h2>Content that helps shoppers decide</h2>
+  <p>Buying guides, size and fit guides and comparison pages catch shoppers who are still choosing. I write them from the questions customers actually ask your shop, then link them to the products they discuss. See <a href="/cost-per-click/">what Google Ads clicks cost in Guildford</a> for a view of which products are expensive to advertise and so worth earning organically.</p>
+
+  <h2>A 90-day plan</h2>
+  <ChecklistFigure title="What the first three months look like" items={["Month 1: audit, tracking set up, top pages chosen", "Month 1: biggest crawl and indexing blockers fixed", "Month 2: category pages rewritten in priority order", "Month 2: product schema and feed checked", "Month 3: first buying guides published", "Month 3: report on orders, revenue and organic landing pages"]} caption="The order changes if the audit finds something urgent." />
+
+  <h2>Prices</h2>
+  <p>A technical audit is £500 and a comprehensive audit is £750. Monthly plans start at £500 for Starter and £1,000 for Growth. A shop with a large catalogue normally begins with the audit so the monthly plan is built around real findings. I am not VAT-registered, so no VAT is added. Details are on the <a href="/pricing/">pricing page</a>.</p>
+
+  <h2>Next step</h2>
+  <p>Send me your shop's address through the form. The <a href="/free-audit/">free audit</a> covers technical health and gives you a factual starting point before you decide on anything paid.</p>
+</GuidePage>

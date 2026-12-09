@@ -1,0 +1,99 @@
+---
+import GuidePage from '../components/GuidePage.astro';
+
+const faqs = [
+  { q: "Is a freelance SEO consultant cheaper than an agency?", a: "Usually on the hourly rate, yes. The 2026 UK price guides I read quote freelancers at roughly £40 to £150 an hour and agencies at roughly £100 to £300, and the ranges overlap. The monthly totals overlap even more, so compare what each quote includes, not only the price." },
+  { q: "Who does the work if I hire you?", a: "I do. I run the audit, make the recommendations, write or brief the pages and send the reports. If a job needs a developer on your side, I write the instructions for them." },
+  { q: "What happens if my consultant is ill or on holiday?", a: "That is the real risk of any one-person service, so ask every consultant for their cover plan. Mine is simple: your accounts stay in your name, every task is written down in your tracker and the work can be handed to someone else at any point." },
+  { q: "Do agencies get better results than consultants?", a: "I found no UK data that compares them fairly, and I would not trust a seller who says otherwise. Results depend on the competition in your search results, the state of your site and the hours spent on it. Ask each candidate to show the work done for a business like yours." },
+  { q: "How long is the contract?", a: "Mine is a three-month initial term and then 30 days' notice. Agency contracts vary from rolling monthly to 12 months. Read the exit terms before the price." },
+  { q: "Should I look at an AI search or GEO service as well?", a: "Ask any candidate how they treat AI search. The honest answer is that it builds on the same basics: clear pages, accurate facts and credible mentions. I cover it in my guide to generative engine optimisation." },
+  { q: "Can I try you before I commit?", a: "Yes. A free audit comes first, and one-off audits start at £400. You decide on the retainer after you have seen how I work." },
+];
+---
+<GuidePage
+  path="/seo-agency-or-consultant/"
+  title="SEO Agency or Consultant? A Guildford Guide"
+  description="SEO agency, freelancer or solo consultant for a Surrey business: who does the work, UK prices, contracts, and when each one is the better hire."
+  headline="SEO agency or consultant: which should a Surrey business hire?"
+  eyebrow="Hiring guide, checked 9 December 2026"
+  crumbs={[{ label: "SEO agency or consultant" }]}
+  lead="Hire an agency when you need a team on many channels at once. Hire a consultant when you want one named person who does the work and answers your calls. Here is how to tell which you are."
+  points={[
+    "The biggest practical difference is who does the work: a named person, or a team behind an account manager.",
+    "UK price guides quote freelancers at about £40 to £150 an hour and agencies at about £100 to £300; both are sellers' price lists.",
+    "Small-business monthly SEO in 2026 guides runs from about £500 to £3,000 whichever you hire.",
+    "Check three things in any quote: named deliverables, contract exit terms and who owns your accounts.",
+    "I am a solo consultant, so I am not neutral. The checklist below works whoever you pick.",
+  ]}
+  facts={[
+    { k: "My monthly plans", v: "From £500 a month" },
+    { k: "My contract", v: "3 months, then 30 days' notice" },
+    { k: "Freelancer hourly (guides)", v: "About £40 to £150" },
+    { k: "Agency hourly (guides)", v: "About £100 to £300" },
+  ]}
+  faqs={faqs}
+  formHeading="Talk to the person who would do the work"
+  formSubject="SEO Guildford: agency or consultant enquiry"
+>
+  <Fragment slot="title">SEO agency or <span class="mark">consultant</span>: which should you hire?</Fragment>
+
+  <h2>The short answer for Surrey businesses</h2>
+  <p>Most small and mid-size Surrey businesses need one thing: more enquiries from search. That job is usually a handful of pages, a tidy site, a good Google Business Profile and steady reporting. One experienced person can do all of it. An agency earns its fee when you need search, paid ads, social media and design under one roof, or when the work is too large for one pair of hands.</p>
+  <p>I am a solo consultant, so I have an interest in this question. I have written the comparison so you can use it to judge any provider, me included.</p>
+
+  <h2>Side by side: who does the work, cost, contract and speed</h2>
+  <div class="not-prose overflow-x-auto my-6">
+    <table class="w-full text-sm border border-border bg-glass">
+      <thead><tr class="bg-surface text-left"><th class="p-2">Question</th><th class="p-2">Solo consultant</th><th class="p-2">Agency</th></tr></thead>
+      <tbody>
+        <tr class="border-t border-border"><td class="p-2"><strong>Who does the work?</strong></td><td class="p-2">The person you meet</td><td class="p-2">A team; ask who exactly touches your site</td></tr>
+        <tr class="border-t border-border"><td class="p-2"><strong>Who do you talk to?</strong></td><td class="p-2">The same person every time</td><td class="p-2">Often an account manager</td></tr>
+        <tr class="border-t border-border"><td class="p-2"><strong>Range of skills</strong></td><td class="p-2">Deep in search; others brought in as needed</td><td class="p-2">Search plus ads, social, design and development</td></tr>
+        <tr class="border-t border-border"><td class="p-2"><strong>Capacity</strong></td><td class="p-2">Limited by one person's hours</td><td class="p-2">Can scale up and cover absences</td></tr>
+        <tr class="border-t border-border"><td class="p-2"><strong>Typical hourly rate (2026 guides)</strong></td><td class="p-2">About £40 to £150</td><td class="p-2">About £100 to £300</td></tr>
+        <tr class="border-t border-border"><td class="p-2"><strong>Contract</strong></td><td class="p-2">Varies; mine is 3 months then 30 days' notice</td><td class="p-2">Varies from monthly to 12 months</td></tr>
+        <tr class="border-t border-border"><td class="p-2"><strong>Best when</strong></td><td class="p-2">You want direct access and a focused job</td><td class="p-2">You need many channels managed together</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="text-sm text-text-muted">Rates come from the UK price guides listed on <a href="/cost/#where-these-numbers-come-from">my SEO cost page</a>, read 7 November 2026. Every source sells SEO, so treat them as asking prices. The rest of the table is my own view of how the two models usually differ.</p>
+
+  <h2>What a consultant costs in the UK, and what I charge</h2>
+  <p>The 2026 guides put small-business SEO at about £500 to £3,000 a month, and one that read 45 published UK prices found a middle of £799 a month in June 2026. My plans are Starter at £500, Growth at £1,000, Premium at £2,000 and Enterprise from £3,500. One-off audits are £400 for AI search, £500 for technical and £750 for a comprehensive review. I am not VAT-registered, so no VAT is added. The full list is on my <a href="/pricing/">pricing page</a> and the sources are on my <a href="/cost/">UK SEO cost guide</a>.</p>
+
+  <h2>When an agency is the better choice</h2>
+  <ul>
+    <li><strong>You need several channels run together,</strong> such as search, paid ads, social and a website rebuild, with one contract.</li>
+    <li><strong>The work needs more hands than one person has,</strong> for example a large shop with thousands of product pages or many locations.</li>
+    <li><strong>You want a named backup</strong> if your lead is away.</li>
+    <li><strong>Your company needs a supplier that fits procurement rules</strong> for insurance, security reviews or a large contract.</li>
+  </ul>
+
+  <h2>When a consultant is the better choice</h2>
+  <ul>
+    <li><strong>You want the person who audited your site to be the person fixing it.</strong></li>
+    <li><strong>The job is clear and contained:</strong> fix the site, improve the key pages, build a local presence and report on enquiries.</li>
+    <li><strong>You want to be able to ask a question and get a direct answer</strong> without it passing through an account manager.</li>
+    <li><strong>You prefer short commitments</strong> and clear exit terms.</li>
+  </ul>
+
+  <h2>Five questions to ask either one before you sign</h2>
+  <ol>
+    <li><strong>Who will do the work on my site, and how many hours a month will they spend?</strong> A good answer is a name and a number.</li>
+    <li><strong>Which of my pages will you change first, and why?</strong> A good answer points at your own data, not a standard package.</li>
+    <li><strong>How will we count enquiries?</strong> Ask for call tracking or a form event set up before work starts.</li>
+    <li><strong>Who owns the accounts?</strong> Search Console, Analytics and Google Business Profile should be in your name from day one.</li>
+    <li><strong>What does it cost to leave?</strong> Ask for the notice period in writing.</li>
+  </ol>
+  <p>More detail on spotting weak answers is in my guide on <a href="/how-to-choose-an-seo-consultant/">how to choose an SEO consultant</a>.</p>
+
+  <h2>Do not buy a ranking promise from anyone</h2>
+  <p>No agency, freelancer or consultant controls Google. A guaranteed position tells you how the seller works, not what you will get. Judge providers on the work they will do, the data they will report and the enquiries you can count.</p>
+
+  <h2>Where AI search fits in</h2>
+  <p>People now ask ChatGPT and Google's AI answers who to hire. Whoever you pick should be able to say what they do about it, and the answer should sound like good search work: clear pages, accurate facts and mentions on credible sites. My view is in the <a href="/generative-engine-optimisation/">generative engine optimisation guide</a>.</p>
+
+  <h2>Next step</h2>
+  <p>If you want to see how I work before deciding, ask for the <a href="/free-audit/">free audit</a>. It covers technical health, local visibility and your Google Business Profile, and gives you a factual starting point. If you would rather compare costs first, read the <a href="/pricing/">pricing page</a>.</p>
+</GuidePage>

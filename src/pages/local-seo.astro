@@ -1,0 +1,74 @@
+---
+import GuidePage from '../components/GuidePage.astro';
+import FlowDiagram from '../components/FlowDiagram.astro';
+import ChecklistFigure from '../components/ChecklistFigure.astro';
+import LocalDemand from '../components/LocalDemand.astro';
+
+const faqs = [
+  { q: "What is local SEO?", a: "Local SEO is the work that gets a business shown when people search for something near them: the Google Business Profile, reviews, listings and the pages on your own site that say what you do and where." },
+  { q: "How do I get into the map results for Guildford?", a: "Google says local results rely on relevance, distance and prominence. In practice that means a complete, verified Business Profile with the right categories, reviews that mention what you do, and a website that backs it up. I cannot move your pin closer to the searcher, so distance is the one factor you cannot change." },
+  { q: "Do I need a shop front to rank locally?", a: "No. Service-area businesses such as tradespeople can run a profile with the address hidden and the areas they serve listed. Google's help page says that if you do not serve customers at your business address, you should remove it from your profile." },
+  { q: "How many reviews do I need?", a: "There is no magic number. Ask every happy customer and reply to every review. Never buy reviews or offer a reward for a positive one, which breaks Google's rules." },
+  { q: "How long does local SEO take?", a: "Fixing a profile can change what shows within weeks. Competitive searches take months. Plan on three months before judging and six before deciding whether to continue." },
+  { q: "How much does local SEO cost?", a: "My monthly plans start at £500 and my one-off audits start at £400. I do not know of a fair UK price survey for local work alone, so compare quotes by what is included." },
+  { q: "Can I do it myself?", a: "Much of it, yes. My free local SEO checklist walks through the basics. Hire help when the competition is strong or you do not have the hours." },
+];
+---
+<GuidePage
+  path="/local-seo/"
+  title="Local SEO for Guildford Businesses"
+  description="Local SEO for Guildford and Surrey: Google Business Profile, reviews, citations and location pages, what it costs and what I do each month."
+  headline="Local SEO for Guildford businesses"
+  eyebrow="Service guide, checked 9 December 2026"
+  crumbs={[{ label: "Local SEO" }]}
+  lead="Local SEO gets your business shown when someone in Guildford searches for what you do. The work is a strong Google Business Profile, honest reviews, consistent listings and pages on your site that match the search."
+  points={[
+    "Google says local results depend on relevance, distance and prominence, so the work is on the first and third.",
+    "A complete, verified Google Business Profile is the starting point; a service-area business can hide its address.",
+    "Reviews and replies carry weight with both searchers and Google; asking for them is allowed, buying them is not.",
+    "Your website needs one clear page per service and area you want to be found for.",
+    "My plans start at £500 a month and audits at £400. A free local check comes first.",
+  ]}
+  facts={[
+    { k: "Google's three local factors", v: "Relevance, distance, prominence" },
+    { k: "Judge it after", v: "3 months minimum" },
+    { k: "Plans from", v: "£500 a month" },
+    { k: "Free first step", v: "Free audit incl. local visibility" },
+  ]}
+  faqs={faqs}
+  formHeading="Ask for a free local check"
+  formSubject="SEO Guildford: local SEO enquiry"
+>
+  <Fragment slot="title">Local SEO for <span class="mark">Guildford</span> businesses</Fragment>
+
+  <h2>What local SEO gets you</h2>
+  <p>A local search is a customer who is ready to act: a call, a request for directions or a quote form. For a Guildford business those actions come from three places: the map results at the top of Google, the ordinary results beneath them and Google's AI answers. Local SEO makes you visible in all three.</p>
+  <LocalDemand services={["plumber", "dentist", "solicitors", "accountants", "hairdresser"]} title="Local searches in Guildford: monthly volume and average click price" />
+  <p>Local searches in Guildford are small in number but valuable. The five above range from 70 to 880 searches a month. Each is a person looking for exactly your service in your town.</p>
+
+  <h2>How the map results decide who shows</h2>
+  <p><a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">Google's help pages</a> name three factors for local results: relevance, distance and prominence. Relevance is how well your profile and site match what was searched. Distance is how close you are to the searcher, or to the place they named. Prominence is how well known you are, drawn from reviews, links, articles and mentions.</p>
+  <FlowDiagram title="The three things Google weighs for local results" steps={[{ t: "Relevance", d: "Profile categories, services and site pages match the search" }, { t: "Distance", d: "How close you are to the searcher; fixed, not something SEO changes" }, { t: "Prominence", d: "Reviews, mentions and links show you are well known" }]} caption="Source: Google Business Profile help. SEO work targets relevance and prominence." />
+
+  <h2>What I do each month</h2>
+  <ul>
+    <li><strong>Profile:</strong> correct categories, services, hours, photos and posts, plus checking for edits Google has suggested.</li>
+    <li><strong>Reviews:</strong> a simple way to ask every customer, and replies written for each one.</li>
+    <li><strong>Listings:</strong> the same name, address and phone details on the main directories, so nothing contradicts your profile.</li>
+    <li><strong>Pages:</strong> a clear page per service and per area you serve, each one useful in its own right. See <a href="/areas/">the areas I cover</a>.</li>
+    <li><strong>Reporting:</strong> calls, direction requests and form enquiries counted and written up, not just rankings.</li>
+  </ul>
+
+  <h2>A local SEO checklist you can run yourself</h2>
+  <ChecklistFigure title="Ten minutes on your own profile" items={["Profile is verified", "Main category matches your main service", "Hours are correct, including bank holidays", "Services are listed with descriptions", "Phone and website link are right", "Photos are recent and your own", "Every review has a reply", "Name and address match your website", "Service areas are listed if you travel to customers", "You know how many calls the profile sent last month"]} caption="My longer version is the local SEO checklist tool." />
+  <p>My free <a href="/tools/local-seo-checklist/">local SEO checklist</a> has 20 items across profile, on-page, technical, reviews and citations, and tracks your progress.</p>
+
+  <h2>Prices and what is included</h2>
+  <p>Local work sits inside my monthly plans, which start at £500 for Starter and £1,000 for Growth. A one-off technical audit is £500 and a comprehensive audit is £750. I am not VAT-registered, so no VAT is added. See the <a href="/pricing/">pricing page</a> for what each plan covers and the <a href="/cost/">UK SEO cost guide</a> for how that compares with published prices.</p>
+
+  <h2>Areas covered</h2>
+  <p>I work with businesses in Guildford, Woking, Godalming, Farnham, Camberley and across Surrey. A business that serves several towns needs a separate useful page for each, not one page with the town name swapped. The <a href="/areas/">areas page</a> explains how I approach that.</p>
+
+  <h2>Next step</h2>
+  <p>Ask for the <a href="/free-audit/">free audit</a>. It looks at your profile and local visibility and gives you a factual starting point, with no obligation.</p>
+</GuidePage>

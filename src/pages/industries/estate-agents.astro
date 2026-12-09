@@ -1,0 +1,71 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import LocalDemand from '../../components/LocalDemand.astro';
+import FlowDiagram from '../../components/FlowDiagram.astro';
+
+const faqs = [
+  { q: "Can an estate agent win valuations without the property portals?", a: "Yes, for the valuation enquiry. Portals dominate property listings, but a vendor choosing an agent searches for a valuation or for agents in their area. Valuation and area pages compete in a different place from the portals." },
+  { q: "Should sales and lettings be separate pages?", a: "Yes. The searches, the customers and the questions differ, so each needs its own pages, titles and calls to action." },
+  { q: "How should I handle listings on my own site?", a: "Make sure each property has its own page that is indexable while it is live, and decide what happens when it sells. Duplicate descriptions copied from the portals add no value." },
+  { q: "How do I measure valuation enquiries?", a: "Track form submissions and calls from the valuation page and report them by month. Rankings alone do not show whether valuations are booked." },
+  { q: "Do branches need their own pages?", a: "Yes, each with its own profile, address, team and local content. Do not copy one page and swap the town." },
+  { q: "How much does it cost?", a: "My monthly plans start at £500 and audits at £400." },
+];
+---
+<GuidePage
+  path="/industries/estate-agents/"
+  title="SEO for Estate Agents in Guildford and Surrey"
+  description="SEO for estate agents and letting agents: valuation pages, area guides, branch profiles, reviews and tracking, with Guildford search and click-price data."
+  headline="SEO for estate agents: winning valuations without relying on portals"
+  eyebrow="Sector guide, checked 9 December 2026"
+  crumbs={[{ label: "Industries", href: "/industries/" }, { label: "SEO for estate agents" }]}
+  lead="Portals take the listing searches. The valuation is where an agent can win: a vendor choosing who to call searches for a valuation or for agents in their area."
+  points={[
+    "Aim organic work at valuation enquiries, not at competing with portals on property searches.",
+    "'Estate agents guildford' has 320 searches a month; the average Google Ads click is £3.86.",
+    "'Letting agents guildford' has 40 searches a month at about £8.40 a click.",
+    "Separate pages for sales and lettings, and one for each branch.",
+    "Plans from £500 a month; a free audit first.",
+  ]}
+  facts={[
+    { k: "'Estate agents Guildford' searches", v: "320 a month" },
+    { k: "Average click, estate agents", v: "£3.86" },
+    { k: "Average click, letting agents", v: "About £8.40" },
+    { k: "Body to check", v: "Propertymark", href: "https://www.propertymark.co.uk/" },
+  ]}
+  faqs={faqs}
+  formHeading="Get a free audit for your agency"
+  formSubject="SEO Guildford: estate agent SEO enquiry"
+>
+  <Fragment slot="title">SEO for <span class="mark">estate agents</span>: winning valuations without relying on portals</Fragment>
+
+  <h2>Where an agent can win</h2>
+  <p>A portal wins a search for a house. An agent wins when a vendor asks who should sell it. That search sounds like a valuation request, a free valuation or the name of an area plus estate agents. I aim the work at those searches and at the profile and reviews beside them.</p>
+  <LocalDemand services={["estate agents", "letting agents", "surveyor", "architect"]} title="Property searches in Guildford: monthly volume and average click price" />
+  <p>Source and method are on the <a href="/cost-per-click/">Guildford click price page</a>.</p>
+
+  <h2>Valuation pages by area and intent</h2>
+  <p>A page for each type of vendor (selling, letting, landlord, probate) and for each area you want valuations from. Each page opens with the answer to what the vendor asks, how the valuation works, how long it takes and what happens next, then the booking form. The areas you cover must be genuine, with real local content on each page.</p>
+
+  <h2>Area and neighbourhood guides</h2>
+  <p>Guides to a neighbourhood, covering its streets, schools, transport and the kinds of homes there, earn links and show local knowledge. Each guide uses facts you confirm or official sources I cite, and it links through to the valuation page for that area.</p>
+
+  <h2>Profile and reviews, branch by branch</h2>
+  <p>Each branch needs its own Google Business Profile with the right category, hours and photos. Reviews from both vendors and landlords carry weight. See <a href="/local-seo/">local SEO</a>.</p>
+
+  <h2>Sales and lettings</h2>
+  <FlowDiagram title="Keep the two businesses apart" steps={[{ t: "Sales", d: "Valuation pages, area guides, sold-price proof" }, { t: "Lettings", d: "Landlord pages, tenant fees information, management" }, { t: "Branches", d: "One profile and page per branch" }]} caption="Each has different searches, customers and calls to action." />
+  <p>Check the <a href="https://www.propertymark.co.uk/" target="_blank" rel="noopener noreferrer">Propertymark</a> and <a href="https://www.asa.org.uk/" target="_blank" rel="noopener noreferrer">ASA</a> guidance on what you must show and what you can claim, and agree wording before publishing.</p>
+
+  <h2>Listings on your own site</h2>
+  <p>Property pages need titles, structured data where suitable, working internal links and a plan for sold and withdrawn listings. I check how your site handles them so you do not build thousands of thin pages.</p>
+
+  <h2>Measuring valuation enquiries</h2>
+  <p>I set up tracking for the valuation form and the phone number so each month's report shows valuations requested, not only rankings.</p>
+
+  <h2>Cost and timescale</h2>
+  <p>A technical audit is £500 and a comprehensive audit is £750. Monthly plans start at £500. I am not VAT-registered. See <a href="/pricing/">pricing</a>. Judge the work after three months and enquiries after six.</p>
+
+  <h2>Next step</h2>
+  <p>Ask for the <a href="/free-audit/">free audit</a>.</p>
+</GuidePage>

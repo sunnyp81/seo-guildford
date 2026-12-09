@@ -1,0 +1,98 @@
+---
+import GuidePage from '../components/GuidePage.astro';
+import ChecklistFigure from '../components/ChecklistFigure.astro';
+
+const qs = [
+  { q: "Who will do the work on my site?", good: "A name, their role and the hours a month they will spend.", bad: "\"Our team\" with no names or hours." },
+  { q: "Which of my pages would you change first, and why?", good: "Specific pages, picked from your own Search Console or analytics data.", bad: "A standard package, or a list of keywords before they have seen your site." },
+  { q: "How will we count enquiries?", good: "Call tracking or a form event set up before work starts, reported monthly.", bad: "\"We report on rankings and traffic.\"" },
+  { q: "Who owns the accounts?", good: "You do: Search Console, Analytics and Google Business Profile in your name from day one.", bad: "Their accounts, or access that disappears when you leave." },
+  { q: "What does it cost to leave?", good: "A written notice period and nothing else.", bad: "A long lock-in or an exit fee." },
+  { q: "How do you build links?", good: "By earning mentions through useful content and real relationships.", bad: "Buying links, or a private network of sites." },
+  { q: "Can I see a site like mine that you have worked on?", good: "A live example and what changed, with the client's permission.", bad: "Only screenshots, or a refusal to show anything." },
+  { q: "What will you do in the first month?", good: "An audit, fixes in priority order and a written plan.", bad: "Vague activity with no deliverables." },
+  { q: "What happens to my rankings if I stop?", good: "A straight answer: improvements to your own pages stay, but ongoing work stops.", bad: "Threats that everything will vanish." },
+  { q: "How do you handle AI search?", good: "As an extension of good search work, with no guaranteed citations.", bad: "A secret method that guarantees you appear in ChatGPT." },
+  { q: "What do you need from me?", good: "A clear list: access, approvals, facts about your business.", bad: "Nothing, or a promise that you will not need to be involved." },
+  { q: "Can I talk to a current client?", good: "Yes, or they explain why not.", bad: "No answer." },
+];
+const faqs = [
+  { q: "What should I look for in an SEO consultant?", a: "A named person who does the work, specific plans drawn from your own data, enquiries counted as the result, accounts kept in your name and a short, clear contract. Everything else is detail." },
+  { q: "What are the red flags?", a: "A guaranteed ranking or position, a refusal to give you access to your own data, vague deliverables, bought links, long lock-ins and a promise that results will arrive in weeks." },
+  { q: "Should I choose the cheapest quote?", a: "Not for that reason alone. A low price can mean few hours. Compare what is included, how many hours a month and what you can count at the end of it." },
+  { q: "Should I choose a local consultant?", a: "It helps for meetings and local knowledge, but SEO is mostly done remotely. Choose on the work and the evidence, then use location as a tie-breaker." },
+  { q: "How long should I give an SEO consultant before judging?", a: "Three months to see whether the right things are being done, six months to judge the enquiries. Anyone promising a result in weeks is guessing." },
+  { q: "Do I need an SEO consultant at all?", a: "Not always. If your site is small and your market is not crowded, the basics in my free checklist may be enough. Hire help when the competition is strong or you do not have the hours." },
+];
+---
+<GuidePage
+  path="/how-to-choose-an-seo-consultant/"
+  title="How to Choose an SEO Consultant: 12 Questions"
+  description="Twelve questions to ask an SEO consultant or agency before you hire, with what a good and a bad answer sounds like, red flags and UK price bands."
+  headline="How to choose an SEO consultant: twelve questions to ask"
+  eyebrow="Hiring guide, checked 9 December 2026"
+  crumbs={[{ label: "How to choose an SEO consultant" }]}
+  lead="Ask every candidate the same twelve questions and compare the answers. A good consultant gives specific, checkable answers. A weak one gives you promises."
+  points={[
+    "Check who does the work, which pages come first and how enquiries will be counted.",
+    "Your accounts must stay in your name; if they will not agree, walk away.",
+    "No one can guarantee a ranking; a guarantee is a red flag, not a feature.",
+    "UK guides put small-business SEO at about £500 to £3,000 a month; compare what each price includes.",
+    "Give any plan three months before judging the work and six before judging the enquiries.",
+  ]}
+  facts={[
+    { k: "Questions to ask", v: "12, listed below" },
+    { k: "Typical UK monthly price", v: "About £500 to £3,000" },
+    { k: "Judge the work after", v: "3 months" },
+    { k: "Judge the enquiries after", v: "6 months" },
+  ]}
+  faqs={faqs}
+  formHeading="Ask me the twelve questions"
+  formSubject="SEO Guildford: choosing a consultant enquiry"
+>
+  <Fragment slot="title">How to choose an <span class="mark">SEO consultant</span>: twelve questions to ask</Fragment>
+
+  <h2>The short version: five checks before you hire anyone</h2>
+  <ol>
+    <li><strong>A named person does the work.</strong></li>
+    <li><strong>The plan starts from your own data,</strong> not a standard package.</li>
+    <li><strong>Enquiries are the measure,</strong> counted from day one.</li>
+    <li><strong>Your accounts stay in your name.</strong></li>
+    <li><strong>You can leave with short notice.</strong></li>
+  </ol>
+  <p>If you are still deciding between a team and one person, read my <a href="/seo-agency-or-consultant/">comparison of an agency and a consultant</a> first.</p>
+
+  <h2>Twelve questions, and what a good and a bad answer sounds like</h2>
+  <div class="not-prose overflow-x-auto my-6">
+    <table class="w-full text-sm border border-border bg-glass">
+      <thead><tr class="bg-surface text-left"><th class="p-2">Question</th><th class="p-2">A good answer</th><th class="p-2">A weak answer</th></tr></thead>
+      <tbody>
+        {qs.map((x, i) => (
+          <tr class="border-t border-border align-top"><td class="p-2"><strong>{i + 1}. {x.q}</strong></td><td class="p-2">{x.good}</td><td class="p-2">{x.bad}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="text-sm text-text-muted">These are my own criteria, built from what to expect of any consultant; they are not a standard.</p>
+
+  <h2>Red flags</h2>
+  <ChecklistFigure title="Walk away if you hear any of these" items={["A guaranteed ranking or position", "Results promised in weeks", "No access to your own Search Console or Analytics", "A price with no named deliverables", "Links bought or built on a private network", "A long lock-in with an exit fee"]} caption="Google's own guidance says no one can guarantee a #1 ranking." />
+  <p>The first one matters most. Google's guidance on hiring an SEO says no one can guarantee a #1 ranking. You can read it in <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" target="_blank" rel="noopener noreferrer">Google Search Central's tips for hiring an SEO</a>.</p>
+
+  <h2>What it should cost in the UK</h2>
+  <p>The 2026 UK guides I read put small-business SEO at about £500 to £3,000 a month. Whito's reading of 45 published UK prices found a middle of £799 a month in June 2026. My plans start at £500 and my audits at £400. Every source sells SEO, so use the numbers to spot a quote that is far outside the range, not to find the correct price. Sources and dates are on my <a href="/cost/">UK SEO cost guide</a>.</p>
+
+  <h2>How to check their work</h2>
+  <ul>
+    <li><strong>Look at a live example</strong> and ask what changed and when.</li>
+    <li><strong>Ask to see a sample report</strong> with real numbers, even if the client name is hidden.</li>
+    <li><strong>Search their own site.</strong> A consultant who cannot make their own pages findable has a harder case to make.</li>
+    <li><strong>Read the contract</strong> for the deliverables, notice period and who owns the accounts.</li>
+  </ul>
+
+  <h2>What results to expect, and when</h2>
+  <p>One guide puts early movement at three to six months and most put meaningful results at six to twelve. Three months is enough to see whether the right fixes are done and the right pages are improving. Six months is when enquiries should tell you whether to continue.</p>
+
+  <h2>Next step</h2>
+  <p>Ask me the twelve questions. My answers are on the <a href="/pricing/">pricing page</a> and in my <a href="/about/">about page</a>, and a <a href="/free-audit/">free audit</a> shows how I work before you commit.</p>
+</GuidePage>
