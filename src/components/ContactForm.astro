@@ -1,5 +1,5 @@
 ---
-// Reusable enquiry form -> StaticForms (hello@seo-guildford.uk).
+// Reusable enquiry form posts through the shared form worker.
 // Drop <ContactForm /> near the foot of any landing page.
 // Confirmation is handled client-side because the site is statically built
 // (Astro.url query params are not available at runtime on a static page).
@@ -66,7 +66,7 @@ const inputClass = "w-full bg-glass border border-border rounded-md px-4 py-2.5 
 
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1">
           <button type="submit" class="cta-button">Send enquiry</button>
-          <span class="text-sm text-text-muted">or email <a href="mailto:hello@seo-guildford.uk" class="text-accent">hello@seo-guildford.uk</a></span>
+          <span class="text-sm text-text-muted">or email <a href="mailto:hello@sunnypatel.co.uk" class="text-accent">hello@sunnypatel.co.uk</a></span>
         </div>
         <p class="text-xs text-text-muted">Free and without obligation. Your details are used only to reply to this enquiry, no mailing lists, no sharing.</p>
       </form>
