@@ -1,35 +1,51 @@
 ---
-// Compact quick-contact form -> StaticForms. Drop <QuickForm /> anywhere.
+// Compact quick-contact form. The homepage variant asks for a website as well as an email.
 // Uses the shared class-based confirmation handled once in Base.astro,
 // so any number of forms on a page all confirm on ?sent=1.
 interface Props {
   heading?: string;
   subject?: string;
   compact?: boolean;
+  websiteRequired?: boolean;
 }
 const {
   heading = "See where you rank, free",
   subject = "SEO Guildford: Quick enquiry",
   compact = false,
+  websiteRequired = false,
 } = Astro.props;
-const redirectTo = `https://seo-guildford.uk${Astro.url.pathname}?sent=1&form=quick`;
+const redirectTo = `https://seo-guildford.uk${Astro.url.pathname}?sent=1&form=${websiteRequired ? 'three-seo-fixes#seo-fixes' : 'quick'}`;
+const fieldClass = "w-full bg-glass border border-border rounded-md px-4 py-2.5 text-text placeholder:text-text-muted/60 focus:outline-none focus:border-accent transition-colors";
 ---
 <div class="quickform">
   <div class="js-enquire-form">
     {heading && <p class="font-heading text-brand text-base mb-3">{heading}</p>}
-    <form action="https://emailit-worker.sunnypat81.workers.dev/" method="POST" class="flex flex-col sm:flex-row gap-3">
+    <form action="https://emailit-worker.sunnypat81.workers.dev/" method="POST" class={websiteRequired ? "space-y-3" : "flex flex-col sm:flex-row gap-3"}>
       <input type="hidden" name="accessKey" value="sf_9e906eb6c00416b9d3354749" />
       <input type="hidden" name="_site" value="seo-guildford.uk" />
       <input type="hidden" name="subject" value={subject} />
       <input type="hidden" name="redirectTo" value={redirectTo} />
       <input type="text" name="honeypot" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave this field blank" />
-      <input type="email" name="email" required autocomplete="email" aria-label="Work email" placeholder="you@company.co.uk"
-             class="flex-1 bg-glass border border-border rounded-md px-4 py-2.5 text-text placeholder:text-text-muted/60 focus:outline-none focus:border-accent transition-colors" />
-      <button type="submit" class="cta-button shrink-0">Book my free audit</button>
+      {websiteRequired ? (
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="seo-fixes-website" class="block mb-1 text-sm font-semibold">Website</label>
+            <input id="seo-fixes-website" name="website" type="url" required autocomplete="url" placeholder="https://yourbusiness.co.uk" class={fieldClass} />
+          </div>
+          <div>
+            <label for="seo-fixes-email" class="block mb-1 text-sm font-semibold">Email</label>
+            <input id="seo-fixes-email" name="email" type="email" required autocomplete="email" placeholder="you@company.co.uk" class={fieldClass} />
+          </div>
+        </div>
+      ) : (
+        <input type="email" name="email" required autocomplete="email" aria-label="Work email" placeholder="you@company.co.uk" class={`${fieldClass} flex-1`} />
+      )}
+      <button type="submit" class="cta-button shrink-0">{websiteRequired ? "Get 3 SEO fixes for your website" : "Book my free audit"}</button>
     </form>
-    {!compact && <p class="cta-note mt-3">Free, no obligation. A reply within one working day.</p>}
+    {!compact && !websiteRequired && <p class="cta-note mt-3">Free, no obligation. A reply within one working day.</p>}
+    {websiteRequired && <p class="mt-2 text-xs text-text-muted">I’ll only use your email to reply to your request.</p>}
   </div>
   <div class="js-enquire-done" hidden>
-    <p class="font-heading text-accent text-base m-0">Thank you, your enquiry is in. I reply personally, usually within one working day.</p>
+    <p class="font-heading text-accent text-base m-0">{websiteRequired ? "Thanks, I’ve got your request. I’ll look at your site and email you the three fixes I’d start with." : "Thank you, your enquiry is in. I reply personally, usually within one working day."}</p>
   </div>
 </div>

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import ContactForm from '../components/ContactForm.astro';
+import QuickForm from '../components/QuickForm.astro';
 import ProofStats from '../components/ProofStats.astro';
 import ProofStrip from '../components/ProofStrip.astro';
 import ToolMarquee from '../components/ToolMarquee.astro';
@@ -16,7 +17,7 @@ const orgSchema = {
   "legalName": "ND Media Ltd",
   "identifier": "10784524",
   "url": "https://seo-guildford.uk",
-  "email": "hello@seo-guildford.uk",
+  "email": "hello@sunnypatel.co.uk",
   "sameAs": ["https://find-and-update.company-information.service.gov.uk/company/10784524"],
   "areaServed": [
     { "@type": "City", "name": "Guildford" },
@@ -142,11 +143,12 @@ const schema = [orgSchema, breadcrumbSchema, webPageSchema, faqSchema];
         <p class="eyebrow hero-eyebrow">Solo SEO consultant &middot; Guildford &amp; Surrey</p>
         <h1 class="hero-title">SEO consultant for <span class="mark">Guildford</span> businesses that need qualified enquiries.</h1>
         <p class="hero-lead">I audit your site. I fix what holds it back in Google and AI search. I report in enquiries, not rankings. You deal with me, not an account manager.</p>
-        <div class="hero-actions">
-          <a href="/free-audit/" class="cta-button">Book my free audit</a>
-          <a href="/pricing/" class="cta-button-outline">See pricing</a>
-        </div>
-        <p class="cta-note">Free and without obligation. I reply within one working day.</p>
+        <section id="seo-fixes" aria-labelledby="seo-fixes-heading" class="mt-6 scroll-mt-24">
+          <h2 id="seo-fixes-heading" class="font-heading text-brand text-xl mb-2">Get 3 SEO fixes for your website</h2>
+          <p class="mb-3 text-text-muted">Send me your website and email. I’ll take a look myself and reply with the three fixes I’d start with. Free, no obligation.</p>
+          <QuickForm heading="" subject="SEO Guildford: 3 SEO fixes request (homepage)" websiteRequired />
+          <p class="mt-3"><a href="/pricing/" class="cta-link">See pricing &rarr;</a></p>
+        </section>
 
         <ul class="hero-facts" aria-label="Pricing and terms at a glance">
           <li><strong>From &pound;400</strong><span>one-off audits</span></li>
@@ -155,10 +157,19 @@ const schema = [orgSchema, breadcrumbSchema, webPageSchema, faqSchema];
         </ul>
         <div class="badge-row">
           <div class="badge-stack" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3A4 4 0 0011 18.7l1-1"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.7 2.6 14.3 0 17M12 3.5c-2.6 2.7-2.6 14.3 0 17"/></svg></span></div>
-          <p><strong>Data I work from:</strong> Google Search Console, GA4, Ahrefs and Bing Webmaster Tools.</p>
+          <p><strong>Data I work from:</strong> Google Search Console, GA4 and Bing Webmaster Tools.</p>
         </div>
       </div>
-      <figure class="audit-sheet" aria-label="Example layout of the audit you receive">
+      <div>
+        <aside aria-label="About Sunny Patel" class="mb-5 flex items-start gap-4">
+          <img src="https://sunnypatel.co.uk/images/sunny-patel-profile.jpg" alt="" width="64" height="64" class="h-16 w-16 shrink-0 rounded-full object-cover" decoding="async" />
+          <div>
+            <p class="font-heading text-brand text-xl m-0"><strong>Sunny Patel</strong></p>
+            <p class="my-1 text-sm text-text-muted">One of my own sites, an EV charging directory, went from 8 Google clicks in April 2026 to 3,281 in November 2026.</p>
+            <a class="cta-link text-sm" href="https://sunnypatel.co.uk/proof/">See the Search Console figures &rarr;</a>
+          </div>
+        </aside>
+        <figure class="audit-sheet" aria-label="Example layout of the audit you receive">
         <div class="audit-sheet-head">
           <span>SEO audit</span>
           <span>Page 1 of 1 &middot; example layout</span>
@@ -182,7 +193,8 @@ const schema = [orgSchema, breadcrumbSchema, webPageSchema, faqSchema];
           </li>
         </ol>
         <p class="audit-sheet-foot">Your own findings replace these. This is the layout, not a client result.</p>
-      </figure>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -347,7 +359,7 @@ const schema = [orgSchema, breadcrumbSchema, webPageSchema, faqSchema];
       <h2 class="text-3xl md:text-4xl font-extrabold text-brand mb-5 reveal">See where you stand</h2>
       <p class="text-text-muted text-lg mb-10 max-w-xl mx-auto reveal" style="--reveal-delay: 0.1s">The free audit is a short PDF within two to three working days. It lists the fixes in order.</p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center reveal" style="--reveal-delay: 0.2s">
-        <a href="/free-audit/" class="cta-button">Start with a free audit</a>
+        <a href="#seo-fixes" class="cta-button">Get 3 SEO fixes for your website</a>
         <a href="/contact/" class="cta-button-outline">Get in touch</a>
       </div>
     </div>

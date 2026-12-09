@@ -18,6 +18,9 @@ const canonicalUrl = canonical || new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL('/og.png', Astro.site).href;
 const year = new Date().getFullYear();
 const currentPath = Astro.url.pathname;
+const isHome = currentPath === '/';
+const primaryCtaHref = isHome ? '#seo-fixes' : '/free-audit/';
+const primaryCtaLabel = isHome ? 'Get 3 SEO fixes' : 'Free Audit';
 const isCurrent = (path: string) => currentPath === path;
 ---
 <!DOCTYPE html>
@@ -70,7 +73,7 @@ const isCurrent = (path: string) => currentPath === path;
         <a href="/pricing/" class="nav-link" aria-current={isCurrent('/pricing/') ? 'page' : undefined}>Pricing</a>
         <a href="/tools/" class="nav-link" aria-current={isCurrent('/tools/') ? 'page' : undefined}>Tools</a>
         <a href="/about/" class="nav-link" aria-current={isCurrent('/about/') ? 'page' : undefined}>About</a>
-        <a href="/free-audit/" class="cta-button !py-2 !px-4 text-sm">Free Audit</a>
+        <a href={primaryCtaHref} class="cta-button !py-2 !px-4 text-sm">{primaryCtaLabel}</a>
       </nav>
       <button id="menu-btn" class="md:hidden p-3 text-brand hover:text-accent transition-colors" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -92,15 +95,15 @@ const isCurrent = (path: string) => currentPath === path;
     <a href="/pricing/">Pricing</a>
     <a href="/about/">About</a>
     <a href="/contact/">Contact</a>
-    <a href="/free-audit/" class="cta-button text-center mt-6 !text-brand-dark">Free Audit</a>
+    <a href={primaryCtaHref} class="cta-button text-center mt-6 !text-brand-dark">{primaryCtaLabel}</a>
   </nav>
 
   <main id="main" class="flex-1">
     <slot />
   </main>
 
-  <div class="sticky-cta" aria-label="Get a free SEO audit">
-    <a href="/free-audit/" class="cta-button">Get your free SEO audit &rarr;</a>
+  <div class="sticky-cta" aria-label={isHome ? "Get 3 SEO fixes" : "Get a free SEO audit"}>
+    <a href={primaryCtaHref} class="cta-button">{isHome ? "Get 3 SEO fixes" : "Get your free SEO audit"} &rarr;</a>
   </div>
 
   <footer class="site-footer mt-16">
@@ -118,7 +121,7 @@ const isCurrent = (path: string) => currentPath === path;
             <span class="text-lg font-extrabold text-accent">Guildford</span>
           </div>
           <p class="text-white/75 text-sm leading-relaxed mb-5">I am a solo SEO consultant working remotely for Guildford and Surrey businesses. Technical SEO, content and AI search, with the price on every service page.</p>
-          <a href="mailto:hello@seo-guildford.uk" class="footer-email text-sm">hello@seo-guildford.uk</a>
+          <a href="mailto:hello@sunnypatel.co.uk" class="footer-email text-sm">hello@sunnypatel.co.uk</a>
         </div>
         <div>
           <h3 class="text-xs font-bold text-white/80 uppercase tracking-widest mb-4">Quick Links</h3>
